@@ -1,0 +1,170 @@
+/* --- Sophisticated Cyberpunk Palette Variables --- */
+:root {
+  --panel-bg: rgba(15, 23, 42, 0.75); /* Deep slate glass */
+  --panel-border: rgba(255, 255, 255, 0.08);
+  --text-main: black;
+  --text-muted: #94a3b8;
+  
+  /* Cyber Accent Glows */
+  --clr-online: #10b981;   /* Emerald Neon */
+  --clr-offline: #ef4444;  /* Crimson Neon */
+  --clr-accent: #6366f1;   /* Indigo Base */
+}
+
+/* Page Background/Wrapper to fit seamlessly into your dashboard app */
+.inventory-page-wrapper {
+  padding: 30px;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* --- Header Section --- */
+.inventory-header { 
+  margin-bottom: 24px;
+  text-align: center;
+}
+.inventory-title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin: 0;
+  text-transform: uppercase;
+
+  background: linear-gradient(90deg, #5274fe, #83f3c1);
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.inventory-subtitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  display: flex;
+  align-self: flex-start;
+  margin-top: 4px;
+  color: #ffffff;
+  
+}
+
+/* --- The Main Glass Inventory Table Container --- */
+.inventory-container {
+  background: var(--panel-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+/* --- Sharp Cyber Table Styling --- */
+.cyber-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+/* Table Head Headers */
+.cyber-table th {
+  background: rgba(30, 41, 59, 0.5);
+  padding: 16px 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #cbd5e1;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Rows and Cells Styling */
+.cyber-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: #cbd5e1;
+  vertical-align: middle;
+  transition: all 0.15s ease;
+}
+
+/* Smooth Row Hover Neon Accent */
+.cyber-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.cyber-table tbody tr:hover {
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.05), transparent);
+}
+
+.cyber-table tbody tr:hover td {
+  color: #ffffff;
+}
+
+/* Custom Highlight Fields */
+.device-primary-cell {
+  font-weight: 600;
+  color: #ffffff !important;
+}
+
+.mono-text {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 13px;
+  color: #38bdf8 !important; /* Sky Blue neon for IPs */
+}
+
+.badge-type {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* --- Glowing Neon Status Pills --- */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+/* Online Tier State */
+.status-pill.online {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--clr-online);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.1);
+}
+.status-pill.online .status-dot {
+  background-color: var(--clr-online);
+  box-shadow: 0 0 8px var(--clr-online);
+}
+
+/* Offline Tier State */
+.status-pill.offline {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--clr-offline);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.1);
+}
+.status-pill.offline .status-dot {
+  background-color: var(--clr-offline);
+  box-shadow: 0 0 8px var(--clr-offline);
+}

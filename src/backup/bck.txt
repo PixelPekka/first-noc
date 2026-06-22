@@ -1,0 +1,133 @@
+import "../../static/css/alert.css";
+import { devices } from "../../data";
+import { useNavigate } from "react-router-dom";
+
+function Alert({ isOpen, onClose }) {
+  const navigate = useNavigate();
+
+  if (!isOpen) return null;
+
+  return (
+    <div className="modal-overlay">
+      <div className="modal-container">
+        <h3>Active Alerts</h3>
+
+        {devices
+          .filter((device) => device.alert !== "None")
+          .map((device) => (
+            <div
+              key={device.id}
+              className={
+                device.alert_type
+                  ? `alert alert-${device.alert_type}`
+                  : "alert alert-primary"
+              }
+              style={{
+                cursor: "pointer",
+                padding: "3px",
+                borderBottom: "1px solid #ddd",
+              }}
+            >
+              <div>
+                <p style={{ fontSize: "12px", marginBottom: "8px" }}>
+                  <strong>{device.name}</strong>
+                  <br />
+                  {device.alert}
+                </p>
+
+                <div className="mt-2 pt-2 border-top text-start">
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm me-2"
+                    style={{ fontSize: "10px" }}
+                    onClick={() => {
+                      onClose();
+                      navigate(`/review/${device.id}`);
+                    }}
+                  >
+                    Take Action
+                  </button>
+
+                  <button
+                    type="button"
+                    className="btn btn-secondary btn-sm"
+                    style={{ fontSize: "10px" }}
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          ))}
+      </div>
+    </div>
+  );
+}
+
+export default Alert;
+
+
+
+import { renderMatches } from "react-router-dom";
+import React from "react";
+import {devices} from "../../data"
+import '../../static/css/inventory.css'
+
+function Inventory() {
+
+
+  return (
+    <>
+      <div style={{alignItems: "center", justifyContent: "center", display: "flex"}}>
+        <h2 style={{ color: "black", fontWeight: "bold"}}>
+          Inventory
+        </h2>
+      </div>
+
+      <div className="container mt-4" style={{ width: "100%" }}>
+        <h2>Device Inventory</h2>
+
+        <table className="table table-bordered table-hover">
+          <thead className="table-dark">
+            <tr>
+              <th>Device Name</th>
+              <th>Type</th>
+              <th>IP Address</th>
+              <th>Vendor</th>
+              <th>Location</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {devices.map((device) => (
+              <tr key={device.id}>
+                <td>{device.name}</td>
+                <td>{device.type}</td>
+                <td>{device.ip}</td>
+                <td>{device.vendor}</td>
+                <td>{device.location}</td>
+                <td>
+                  {device.status === "Online" ? "🟢 Online" : "🔴 Offline"}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+export default Inventory;
+
+
+
+
+
+
+
+
+
+
+
+
