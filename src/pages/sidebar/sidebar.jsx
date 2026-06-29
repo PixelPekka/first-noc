@@ -9,7 +9,7 @@ function Sidebar() {
     <>
       <nav
         className="d-flex flex-column vh bg-dark text-white p-3"
-        style={{ width: "200px" , height:"100vh" }} 
+        style={{ width: "200px" , height:"100" }} 
       > 
         <h4 className="mb-4">Content</h4>
 

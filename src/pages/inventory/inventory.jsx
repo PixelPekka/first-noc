@@ -1,14 +1,29 @@
-import React from "react";
-import { devices } from "../../data";
-import "../../static/css/inventory.css"; // Import the new sharp stylesheet
+import React, { useEffect, useState } from "react";
+import "../../static/css/inventory.css";
 
 function Inventory() {
+  const [devices, setDevices] = useState([]);
+
+  useEffect(() => {
+    fetch("http://localhost:3000/api/alerts")
+      .then((res) => res.json())
+      .then((data) => {
+        setDevices(data.data);
+      })
+      .catch((err) => console.error("Error fetching inventory:", err));
+  }, []);
+
   return (
-    <div className="inventory-page-wrapper" style={{backgroundColor:" rgba(15, 23, 42, 0.75)"}}>
+    <div
+      className="inventory-page-wrapper"
+      style={{ backgroundColor: "rgba(15, 23, 42, 0.75)" }}
+    >
       <div className="inventory-header">
         <h2 className="inventory-title">Device Inventory</h2>
         <div>
-        <span className="inventory-subtitle">{devices.length} Total Assets Managed</span>
+          <span className="inventory-subtitle">
+            {devices.length} Total Assets Managed
+          </span>
         </div>
       </div>
 
@@ -17,31 +32,52 @@ function Inventory() {
           <table className="cyber-table">
             <thead>
               <tr>
+                <th>ID</th>
                 <th>Device Name</th>
                 <th>Type</th>
                 <th>IP Address</th>
-                <th>Vendor</th>
-                <th>Location</th>
+                <th>Severity</th>
                 <th>Status</th>
               </tr>
             </thead>
+
             <tbody>
               {devices.map((device) => (
-                <tr key={device.id}>
-                  <td className="device-primary-cell">{device.name}</td>
-                  <td><span className="badge-type">{device.type}</span></td>
-                  <td className="mono-text">{device.ip}</td>
-                  <td>{device.vendor}</td>
-                  <td>{device.location}</td>
+                <tr key={device.ID}>
+                  <td>{device.ID}</td>
+
+                  <td className="device-primary-cell">
+                    {device["Device Name"]}
+                  </td>
+
                   <td>
-                    <span className={`status-pill ${device.status.toLowerCase()}`}>
+                    <span className="badge-type">
+                      {device["Device Type"]}
+                    </span>
+                  </td>
+
+                  <td className="mono-text">
+                    {device["IP Address"]}
+                  </td>
+
+                  <td>{device.Severity}</td>
+
+                  <td>
+                    <span
+                      className={`status-pill ${
+                        device.Status
+                          ? device.Status.toLowerCase()
+                          : "open"
+                      }`}
+                    >
                       <span className="status-dot"></span>
-                      {device.status}
+                      {device.Status}
                     </span>
                   </td>
                 </tr>
               ))}
             </tbody>
+
           </table>
         </div>
       </div>

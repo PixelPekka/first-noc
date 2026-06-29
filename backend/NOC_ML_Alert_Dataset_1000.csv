@@ -1,0 +1,1001 @@
+id,Timestamp,IP Address,Device Type,Device Name,CPU(%),Memory(%),Disk(%),Latency(ms),PacketLoss(%),Alert Type,Severity,Status,Label
+ALT00001,22-06-2026 10:02,192.168.1.10,Firewall,FW-EDGE-01,77,77,68,457,2.9,Memory Leak,High,Open,Abnormal
+ALT00002,22-06-2026 10:09,192.168.1.10,Firewall,FW-EDGE-01,76,77,92,388,1.5,Rule Violation,High,Investigating,Abnormal
+ALT00003,22-06-2026 10:16,192.168.1.10,Firewall,FW-EDGE-01,78,95,60,468,16.3,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00004,22-06-2026 10:22,192.168.1.10,Firewall,FW-EDGE-01,100,94,81,132,2.8,Disk Failure,Critical,Open,Abnormal
+ALT00005,22-06-2026 10:28,192.168.1.10,Firewall,FW-EDGE-01,21,17,66,30,0.3,Low Memory,Low,Resolved,Normal
+ALT00006,22-06-2026 10:30,192.168.1.10,Firewall,FW-EDGE-01,45,54,43,37,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00007,22-06-2026 10:31,192.168.1.10,Firewall,FW-EDGE-01,23,20,34,7,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00008,22-06-2026 10:37,192.168.1.10,Firewall,FW-EDGE-01,76,91,77,439,18.8,Malware Detected,High,Open,Abnormal
+ALT00009,22-06-2026 10:40,192.168.1.10,Firewall,FW-EDGE-01,15,44,44,18,0.5,Traffic Normal,Low,Closed,Normal
+ALT00010,22-06-2026 10:44,192.168.1.10,Firewall,FW-EDGE-01,8,29,22,21,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00011,22-06-2026 10:48,192.168.1.10,Firewall,FW-EDGE-01,25,28,61,32,0.2,Low Memory,Low,Closed,Normal
+ALT00012,22-06-2026 10:56,192.168.1.10,Firewall,FW-EDGE-01,77,93,95,355,6,Link Down,Critical,Resolved,Abnormal
+ALT00013,22-06-2026 11:03,192.168.1.10,Firewall,FW-EDGE-01,86,85,65,466,1.9,Link Down,Critical,Open,Abnormal
+ALT00014,22-06-2026 11:06,192.168.1.10,Firewall,FW-EDGE-01,32,53,24,25,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00015,22-06-2026 11:11,192.168.1.10,Firewall,FW-EDGE-01,5,58,66,8,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00016,22-06-2026 11:16,192.168.1.10,Firewall,FW-EDGE-01,12,33,47,11,0.2,Routine Check,Low,Closed,Normal
+ALT00017,22-06-2026 11:21,192.168.1.10,Firewall,FW-EDGE-01,16,47,26,20,0.4,Heartbeat OK,Low,Closed,Normal
+ALT00018,22-06-2026 11:25,192.168.1.10,Firewall,FW-EDGE-01,87,100,93,80,12.4,High CPU Usage,Medium,Resolved,Abnormal
+ALT00019,22-06-2026 11:26,192.168.1.10,Firewall,FW-EDGE-01,98,96,79,202,2.1,Malware Detected,High,Open,Abnormal
+ALT00020,22-06-2026 11:28,192.168.1.10,Firewall,FW-EDGE-01,9,49,69,9,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00021,22-06-2026 11:31,192.168.1.10,Firewall,FW-EDGE-01,100,76,94,466,14.9,Disk Full,Critical,Investigating,Abnormal
+ALT00022,22-06-2026 11:36,192.168.1.10,Firewall,FW-EDGE-01,84,98,93,311,3.3,Malware Detected,High,Investigating,Abnormal
+ALT00023,22-06-2026 11:38,192.168.1.10,Firewall,FW-EDGE-01,87,77,97,192,1.1,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00024,22-06-2026 11:42,192.168.1.10,Firewall,FW-EDGE-01,97,80,64,343,5.5,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00025,22-06-2026 11:46,192.168.1.10,Firewall,FW-EDGE-01,41,51,50,16,0.4,Link Stable,Low,Resolved,Normal
+ALT00026,22-06-2026 11:50,192.168.1.10,Firewall,FW-EDGE-01,81,83,86,319,17.4,Disk Full,Critical,Open,Abnormal
+ALT00027,22-06-2026 11:52,192.168.1.10,Firewall,FW-EDGE-01,95,97,66,207,4.6,Backend Unreachable,Critical,Resolved,Abnormal
+ALT00028,22-06-2026 11:55,192.168.1.10,Firewall,FW-EDGE-01,34,30,24,29,0.4,Routine Check,Low,Closed,Normal
+ALT00029,22-06-2026 11:57,192.168.1.10,Firewall,FW-EDGE-01,96,70,65,465,17.1,Agent Down,High,Investigating,Abnormal
+ALT00030,22-06-2026 12:04,192.168.1.10,Firewall,FW-EDGE-01,30,18,30,25,0,Traffic Normal,Low,Resolved,Normal
+ALT00031,22-06-2026 12:09,192.168.1.10,Firewall,FW-EDGE-01,34,33,47,36,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00032,22-06-2026 12:12,192.168.1.10,Firewall,FW-EDGE-01,100,71,97,456,11.3,Disk Failure,Critical,Open,Abnormal
+ALT00033,22-06-2026 12:13,192.168.1.10,Firewall,FW-EDGE-01,86,99,93,160,2.1,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00034,22-06-2026 12:16,192.168.1.10,Firewall,FW-EDGE-01,91,97,75,286,3.3,Rule Violation,High,Investigating,Abnormal
+ALT00035,22-06-2026 12:17,192.168.1.10,Firewall,FW-EDGE-01,42,51,53,21,0.5,Low CPU,Low,Healthy,Normal
+ALT00036,22-06-2026 12:23,192.168.1.10,Firewall,FW-EDGE-01,74,91,79,314,7,CPU Spike,Medium,Open,Abnormal
+ALT00037,22-06-2026 12:24,192.168.1.10,Firewall,FW-EDGE-01,11,19,54,14,0.3,Low Memory,Low,Healthy,Normal
+ALT00038,22-06-2026 12:30,192.168.1.10,Firewall,FW-EDGE-01,28,33,30,29,0.4,Traffic Normal,Low,Closed,Normal
+ALT00039,22-06-2026 12:35,192.168.1.10,Firewall,FW-EDGE-01,38,15,62,36,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00040,22-06-2026 12:37,192.168.1.10,Firewall,FW-EDGE-01,21,22,26,36,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00041,22-06-2026 12:41,192.168.1.10,Firewall,FW-EDGE-01,45,31,52,32,0.1,Traffic Normal,Low,Healthy,Normal
+ALT00042,22-06-2026 12:43,192.168.1.10,Firewall,FW-EDGE-01,22,17,20,22,0.4,Heartbeat OK,Low,Closed,Normal
+ALT00043,22-06-2026 12:48,192.168.1.10,Firewall,FW-EDGE-01,87,92,87,367,1.2,Replication Lag,High,Open,Abnormal
+ALT00044,22-06-2026 12:51,192.168.1.10,Firewall,FW-EDGE-01,28,52,55,10,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00045,22-06-2026 12:56,192.168.1.10,Firewall,FW-EDGE-01,98,81,73,429,5.7,Unauthorized Login,Critical,Open,Abnormal
+ALT00046,22-06-2026 13:02,192.168.1.10,Firewall,FW-EDGE-01,31,54,67,10,0.5,Heartbeat OK,Low,Healthy,Normal
+ALT00047,22-06-2026 13:05,192.168.1.10,Firewall,FW-EDGE-01,16,41,21,12,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00048,22-06-2026 13:12,192.168.1.10,Firewall,FW-EDGE-01,20,32,30,7,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00049,22-06-2026 13:20,192.168.1.10,Firewall,FW-EDGE-01,81,79,74,194,1.4,Replication Lag,High,Investigating,Abnormal
+ALT00050,22-06-2026 13:27,192.168.1.10,Firewall,FW-EDGE-01,100,94,77,259,13.2,Rule Violation,High,Resolved,Abnormal
+ALT00051,22-06-2026 10:06,192.168.1.11,Router,RTR-BACKBONE-01,21,26,57,17,0,Healthy,Low,Closed,Normal
+ALT00052,22-06-2026 10:13,192.168.1.11,Router,RTR-BACKBONE-01,83,89,92,139,8.3,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00053,22-06-2026 10:18,192.168.1.11,Router,RTR-BACKBONE-01,70,86,94,431,14.7,Disk Full,Critical,Investigating,Abnormal
+ALT00054,22-06-2026 10:24,192.168.1.11,Router,RTR-BACKBONE-01,26,54,40,8,0.4,Link Stable,Low,Resolved,Normal
+ALT00055,22-06-2026 10:29,192.168.1.11,Router,RTR-BACKBONE-01,30,59,38,36,0.1,Routine Check,Low,Resolved,Normal
+ALT00056,22-06-2026 10:36,192.168.1.11,Router,RTR-BACKBONE-01,44,51,39,26,0.3,Traffic Normal,Low,Healthy,Normal
+ALT00057,22-06-2026 10:41,192.168.1.11,Router,RTR-BACKBONE-01,95,88,98,415,7.1,Disk Full,Critical,Resolved,Abnormal
+ALT00058,22-06-2026 10:49,192.168.1.11,Router,RTR-BACKBONE-01,35,25,62,6,0.1,Low Memory,Low,Closed,Normal
+ALT00059,22-06-2026 10:55,192.168.1.11,Router,RTR-BACKBONE-01,91,79,74,492,4.8,DB Connection Fail,Critical,Open,Abnormal
+ALT00060,22-06-2026 10:56,192.168.1.11,Router,RTR-BACKBONE-01,89,97,64,313,8.9,DNS Resolution Failure,Critical,Investigating,Abnormal
+ALT00061,22-06-2026 11:03,192.168.1.11,Router,RTR-BACKBONE-01,14,56,64,1,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00062,22-06-2026 11:10,192.168.1.11,Router,RTR-BACKBONE-01,84,71,95,207,18.4,RAID Degraded,Critical,Open,Abnormal
+ALT00063,22-06-2026 11:18,192.168.1.11,Router,RTR-BACKBONE-01,91,86,95,384,7,Replication Lag,High,Resolved,Abnormal
+ALT00064,22-06-2026 11:25,192.168.1.11,Router,RTR-BACKBONE-01,33,25,67,31,0.2,Low Memory,Low,Healthy,Normal
+ALT00065,22-06-2026 11:30,192.168.1.11,Router,RTR-BACKBONE-01,36,55,35,18,0.2,Low Memory,Low,Closed,Normal
+ALT00066,22-06-2026 11:35,192.168.1.11,Router,RTR-BACKBONE-01,80,98,94,121,3.6,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00067,22-06-2026 11:42,192.168.1.11,Router,RTR-BACKBONE-01,18,19,46,27,0.2,Link Stable,Low,Resolved,Normal
+ALT00068,22-06-2026 11:49,192.168.1.11,Router,RTR-BACKBONE-01,82,98,97,436,1.4,Disk Full,Critical,Resolved,Abnormal
+ALT00069,22-06-2026 11:57,192.168.1.11,Router,RTR-BACKBONE-01,79,94,84,294,11.2,Malware Detected,High,Investigating,Abnormal
+ALT00070,22-06-2026 12:05,192.168.1.11,Router,RTR-BACKBONE-01,85,70,84,252,13.7,Disk Full,Critical,Resolved,Abnormal
+ALT00071,22-06-2026 12:08,192.168.1.11,Router,RTR-BACKBONE-01,44,49,21,26,0.3,Traffic Normal,Low,Closed,Normal
+ALT00072,22-06-2026 12:09,192.168.1.11,Router,RTR-BACKBONE-01,74,97,89,173,2,Disk Full,Critical,Resolved,Abnormal
+ALT00073,22-06-2026 12:15,192.168.1.11,Router,RTR-BACKBONE-01,80,94,84,222,15.3,Backend Unreachable,Critical,Resolved,Abnormal
+ALT00074,22-06-2026 12:20,192.168.1.11,Router,RTR-BACKBONE-01,6,49,23,23,0.1,Low CPU,Low,Healthy,Normal
+ALT00075,22-06-2026 12:21,192.168.1.11,Router,RTR-BACKBONE-01,17,16,59,10,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00076,22-06-2026 12:23,192.168.1.11,Router,RTR-BACKBONE-01,34,59,36,24,0.1,Traffic Normal,Low,Closed,Normal
+ALT00077,22-06-2026 12:25,192.168.1.11,Router,RTR-BACKBONE-01,24,21,57,2,0.5,Traffic Normal,Low,Closed,Normal
+ALT00078,22-06-2026 12:32,192.168.1.11,Router,RTR-BACKBONE-01,72,88,100,204,2.9,Disk Failure,Critical,Open,Abnormal
+ALT00079,22-06-2026 12:34,192.168.1.11,Router,RTR-BACKBONE-01,7,37,54,28,0.3,Low Memory,Low,Healthy,Normal
+ALT00080,22-06-2026 12:40,192.168.1.11,Router,RTR-BACKBONE-01,96,85,66,301,19.3,Disk Full,Critical,Resolved,Abnormal
+ALT00081,22-06-2026 12:43,192.168.1.11,Router,RTR-BACKBONE-01,38,56,37,40,0.4,Link Stable,Low,Closed,Normal
+ALT00082,22-06-2026 12:51,192.168.1.11,Router,RTR-BACKBONE-01,42,32,40,16,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00083,22-06-2026 12:56,192.168.1.11,Router,RTR-BACKBONE-01,34,51,59,25,0.2,Traffic Normal,Low,Resolved,Normal
+ALT00084,22-06-2026 13:02,192.168.1.11,Router,RTR-BACKBONE-01,81,95,76,254,6.3,Disk Failure,Critical,Open,Abnormal
+ALT00085,22-06-2026 13:03,192.168.1.11,Router,RTR-BACKBONE-01,10,30,66,27,0.2,Traffic Normal,Low,Healthy,Normal
+ALT00086,22-06-2026 13:11,192.168.1.11,Router,RTR-BACKBONE-01,33,16,25,19,0.1,Low CPU,Low,Closed,Normal
+ALT00087,22-06-2026 13:15,192.168.1.11,Router,RTR-BACKBONE-01,81,85,95,351,7.5,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00088,22-06-2026 13:21,192.168.1.11,Router,RTR-BACKBONE-01,24,31,34,8,0.4,Routine Check,Low,Resolved,Normal
+ALT00089,22-06-2026 13:23,192.168.1.11,Router,RTR-BACKBONE-01,16,27,33,31,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00090,22-06-2026 13:28,192.168.1.11,Router,RTR-BACKBONE-01,17,33,34,24,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00091,22-06-2026 13:31,192.168.1.11,Router,RTR-BACKBONE-01,87,79,68,406,17.5,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00092,22-06-2026 13:33,192.168.1.11,Router,RTR-BACKBONE-01,23,45,50,29,0.2,Low Memory,Low,Healthy,Normal
+ALT00093,22-06-2026 13:38,192.168.1.11,Router,RTR-BACKBONE-01,12,19,45,32,0,Low CPU,Low,Closed,Normal
+ALT00094,22-06-2026 13:39,192.168.1.11,Router,RTR-BACKBONE-01,100,79,65,207,3.3,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00095,22-06-2026 13:43,192.168.1.11,Router,RTR-BACKBONE-01,33,43,39,38,0.5,Low CPU,Low,Resolved,Normal
+ALT00096,22-06-2026 13:44,192.168.1.11,Router,RTR-BACKBONE-01,11,28,60,14,0.1,Link Stable,Low,Healthy,Normal
+ALT00097,22-06-2026 13:47,192.168.1.11,Router,RTR-BACKBONE-01,72,75,60,289,9.6,Agent Down,High,Resolved,Abnormal
+ALT00098,22-06-2026 13:52,192.168.1.11,Router,RTR-BACKBONE-01,92,79,89,116,14.1,Latency Spike,Medium,Open,Abnormal
+ALT00099,22-06-2026 13:56,192.168.1.11,Router,RTR-BACKBONE-01,19,56,29,18,0.4,Low Memory,Low,Healthy,Normal
+ALT00100,22-06-2026 13:57,192.168.1.11,Router,RTR-BACKBONE-01,89,93,96,227,9.3,Latency Spike,Medium,Resolved,Abnormal
+ALT00101,22-06-2026 10:05,192.168.1.12,Switch,SW-CORE-01,37,49,51,29,0,Routine Check,Low,Healthy,Normal
+ALT00102,22-06-2026 10:12,192.168.1.12,Switch,SW-CORE-01,21,16,25,15,0.5,Low Memory,Low,Closed,Normal
+ALT00103,22-06-2026 10:13,192.168.1.12,Switch,SW-CORE-01,22,51,22,12,0.2,Link Stable,Low,Closed,Normal
+ALT00104,22-06-2026 10:21,192.168.1.12,Switch,SW-CORE-01,42,42,60,32,0.5,Traffic Normal,Low,Resolved,Normal
+ALT00105,22-06-2026 10:27,192.168.1.12,Switch,SW-CORE-01,11,25,41,27,0.3,Routine Check,Low,Resolved,Normal
+ALT00106,22-06-2026 10:34,192.168.1.12,Switch,SW-CORE-01,7,44,25,21,0.1,Low Memory,Low,Healthy,Normal
+ALT00107,22-06-2026 10:41,192.168.1.12,Switch,SW-CORE-01,5,57,54,30,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00108,22-06-2026 10:47,192.168.1.12,Switch,SW-CORE-01,45,43,68,4,0.1,Low CPU,Low,Closed,Normal
+ALT00109,22-06-2026 10:50,192.168.1.12,Switch,SW-CORE-01,36,22,21,39,0.4,Low CPU,Low,Closed,Normal
+ALT00110,22-06-2026 10:53,192.168.1.12,Switch,SW-CORE-01,87,83,65,195,19.9,Port Scan Detect,High,Open,Abnormal
+ALT00111,22-06-2026 11:01,192.168.1.12,Switch,SW-CORE-01,14,46,65,19,0.3,Link Stable,Low,Resolved,Normal
+ALT00112,22-06-2026 11:08,192.168.1.12,Switch,SW-CORE-01,20,44,55,10,0.2,Low CPU,Low,Closed,Normal
+ALT00113,22-06-2026 11:11,192.168.1.12,Switch,SW-CORE-01,31,36,70,33,0.1,Routine Check,Low,Healthy,Normal
+ALT00114,22-06-2026 11:16,192.168.1.12,Switch,SW-CORE-01,42,52,62,32,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00115,22-06-2026 11:24,192.168.1.12,Switch,SW-CORE-01,94,87,84,313,18.7,Agent Down,High,Investigating,Abnormal
+ALT00116,22-06-2026 11:28,192.168.1.12,Switch,SW-CORE-01,31,17,40,31,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00117,22-06-2026 11:35,192.168.1.12,Switch,SW-CORE-01,14,46,22,9,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00118,22-06-2026 11:41,192.168.1.12,Switch,SW-CORE-01,33,21,53,30,0,Heartbeat OK,Low,Healthy,Normal
+ALT00119,22-06-2026 11:48,192.168.1.12,Switch,SW-CORE-01,9,45,70,17,0.2,Traffic Normal,Low,Closed,Normal
+ALT00120,22-06-2026 11:55,192.168.1.12,Switch,SW-CORE-01,26,58,54,25,0.5,Heartbeat OK,Low,Closed,Normal
+ALT00121,22-06-2026 12:03,192.168.1.12,Switch,SW-CORE-01,44,19,35,19,0.5,Healthy,Low,Closed,Normal
+ALT00122,22-06-2026 12:05,192.168.1.12,Switch,SW-CORE-01,45,60,26,29,0.1,Healthy,Low,Resolved,Normal
+ALT00123,22-06-2026 12:06,192.168.1.12,Switch,SW-CORE-01,79,81,83,300,3.8,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00124,22-06-2026 12:09,192.168.1.12,Switch,SW-CORE-01,89,97,84,397,14,Rule Violation,High,Resolved,Abnormal
+ALT00125,22-06-2026 12:12,192.168.1.12,Switch,SW-CORE-01,84,78,60,491,9.8,Memory Leak,High,Open,Abnormal
+ALT00126,22-06-2026 12:15,192.168.1.12,Switch,SW-CORE-01,88,79,100,297,14.1,Malware Detected,High,Resolved,Abnormal
+ALT00127,22-06-2026 12:20,192.168.1.12,Switch,SW-CORE-01,97,85,66,201,8.2,CPU Spike,Medium,Open,Abnormal
+ALT00128,22-06-2026 12:25,192.168.1.12,Switch,SW-CORE-01,6,57,45,18,0,Routine Check,Low,Closed,Normal
+ALT00129,22-06-2026 12:26,192.168.1.12,Switch,SW-CORE-01,36,33,69,15,0.3,Link Stable,Low,Resolved,Normal
+ALT00130,22-06-2026 12:30,192.168.1.12,Switch,SW-CORE-01,21,58,68,9,0.3,Low Memory,Low,Closed,Normal
+ALT00131,22-06-2026 12:31,192.168.1.12,Switch,SW-CORE-01,71,88,83,454,3.5,Replication Lag,High,Open,Abnormal
+ALT00132,22-06-2026 12:37,192.168.1.12,Switch,SW-CORE-01,17,23,70,35,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00133,22-06-2026 12:42,192.168.1.12,Switch,SW-CORE-01,35,33,67,22,0.4,Routine Check,Low,Resolved,Normal
+ALT00134,22-06-2026 12:44,192.168.1.12,Switch,SW-CORE-01,97,91,85,491,11.6,DB Connection Fail,Critical,Open,Abnormal
+ALT00135,22-06-2026 12:51,192.168.1.12,Switch,SW-CORE-01,73,84,83,424,15.2,Agent Down,High,Open,Abnormal
+ALT00136,22-06-2026 12:58,192.168.1.12,Switch,SW-CORE-01,11,58,34,31,0,Routine Check,Low,Closed,Normal
+ALT00137,22-06-2026 13:04,192.168.1.12,Switch,SW-CORE-01,9,55,49,20,0.3,Traffic Normal,Low,Healthy,Normal
+ALT00138,22-06-2026 13:07,192.168.1.12,Switch,SW-CORE-01,79,85,67,129,5.5,Unauthorized Login,Critical,Investigating,Abnormal
+ALT00139,22-06-2026 13:14,192.168.1.12,Switch,SW-CORE-01,39,41,57,10,0.4,Link Stable,Low,Closed,Normal
+ALT00140,22-06-2026 13:16,192.168.1.12,Switch,SW-CORE-01,31,32,22,24,0.1,Low Memory,Low,Resolved,Normal
+ALT00141,22-06-2026 13:20,192.168.1.12,Switch,SW-CORE-01,28,49,61,23,0,Healthy,Low,Resolved,Normal
+ALT00142,22-06-2026 13:24,192.168.1.12,Switch,SW-CORE-01,34,20,62,14,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00143,22-06-2026 13:25,192.168.1.12,Switch,SW-CORE-01,77,74,96,185,2.3,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00144,22-06-2026 13:29,192.168.1.12,Switch,SW-CORE-01,26,24,70,39,0,Traffic Normal,Low,Healthy,Normal
+ALT00145,22-06-2026 13:32,192.168.1.12,Switch,SW-CORE-01,16,22,62,2,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00146,22-06-2026 13:36,192.168.1.12,Switch,SW-CORE-01,16,31,23,9,0.4,Healthy,Low,Closed,Normal
+ALT00147,22-06-2026 13:38,192.168.1.12,Switch,SW-CORE-01,33,38,52,38,0.1,Low CPU,Low,Closed,Normal
+ALT00148,22-06-2026 13:42,192.168.1.12,Switch,SW-CORE-01,38,34,49,2,0,Healthy,Low,Resolved,Normal
+ALT00149,22-06-2026 13:49,192.168.1.12,Switch,SW-CORE-01,36,60,48,5,0.4,Healthy,Low,Resolved,Normal
+ALT00150,22-06-2026 13:52,192.168.1.12,Switch,SW-CORE-01,89,90,97,360,14.5,Memory Leak,High,Resolved,Abnormal
+ALT00151,22-06-2026 10:05,192.168.1.20,Server,APP-SERVER-01,32,21,70,8,0.4,Low Memory,Low,Closed,Normal
+ALT00152,22-06-2026 10:09,192.168.1.20,Server,APP-SERVER-01,31,36,49,26,0.2,Traffic Normal,Low,Healthy,Normal
+ALT00153,22-06-2026 10:15,192.168.1.20,Server,APP-SERVER-01,21,38,29,31,0,Link Stable,Low,Healthy,Normal
+ALT00154,22-06-2026 10:17,192.168.1.20,Server,APP-SERVER-01,28,23,55,4,0.3,Link Stable,Low,Closed,Normal
+ALT00155,22-06-2026 10:23,192.168.1.20,Server,APP-SERVER-01,27,57,68,28,0.4,Low CPU,Low,Closed,Normal
+ALT00156,22-06-2026 10:24,192.168.1.20,Server,APP-SERVER-01,24,37,26,37,0.3,Low Memory,Low,Healthy,Normal
+ALT00157,22-06-2026 10:32,192.168.1.20,Server,APP-SERVER-01,81,97,95,268,3.2,Packet Loss,High,Open,Abnormal
+ALT00158,22-06-2026 10:36,192.168.1.20,Server,APP-SERVER-01,40,54,59,36,0,Heartbeat OK,Low,Closed,Normal
+ALT00159,22-06-2026 10:41,192.168.1.20,Server,APP-SERVER-01,92,94,79,253,7.7,Memory Leak,High,Investigating,Abnormal
+ALT00160,22-06-2026 10:44,192.168.1.20,Server,APP-SERVER-01,9,24,67,2,0,Low CPU,Low,Closed,Normal
+ALT00161,22-06-2026 10:48,192.168.1.20,Server,APP-SERVER-01,80,75,83,239,14.7,Replication Lag,High,Open,Abnormal
+ALT00162,22-06-2026 10:49,192.168.1.20,Server,APP-SERVER-01,91,72,77,306,13.6,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00163,22-06-2026 10:57,192.168.1.20,Server,APP-SERVER-01,37,22,42,28,0.1,Traffic Normal,Low,Closed,Normal
+ALT00164,22-06-2026 11:05,192.168.1.20,Server,APP-SERVER-01,7,29,45,39,0,Routine Check,Low,Healthy,Normal
+ALT00165,22-06-2026 11:10,192.168.1.20,Server,APP-SERVER-01,13,31,38,21,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00166,22-06-2026 11:17,192.168.1.20,Server,APP-SERVER-01,87,92,74,336,11.6,CPU Spike,Medium,Open,Abnormal
+ALT00167,22-06-2026 11:19,192.168.1.20,Server,APP-SERVER-01,83,70,89,119,17.4,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00168,22-06-2026 11:26,192.168.1.20,Server,APP-SERVER-01,23,22,45,2,0.5,Low CPU,Low,Healthy,Normal
+ALT00169,22-06-2026 11:34,192.168.1.20,Server,APP-SERVER-01,10,42,26,16,0.2,Routine Check,Low,Resolved,Normal
+ALT00170,22-06-2026 11:36,192.168.1.20,Server,APP-SERVER-01,93,80,74,250,15.8,Latency Spike,Medium,Open,Abnormal
+ALT00171,22-06-2026 11:38,192.168.1.20,Server,APP-SERVER-01,27,37,66,10,0.1,Traffic Normal,Low,Healthy,Normal
+ALT00172,22-06-2026 11:43,192.168.1.20,Server,APP-SERVER-01,94,94,64,170,19.1,Link Down,Critical,Resolved,Abnormal
+ALT00173,22-06-2026 11:51,192.168.1.20,Server,APP-SERVER-01,42,43,63,37,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00174,22-06-2026 11:57,192.168.1.20,Server,APP-SERVER-01,25,24,48,5,0.2,Link Stable,Low,Closed,Normal
+ALT00175,22-06-2026 12:02,192.168.1.20,Server,APP-SERVER-01,8,37,52,5,0.2,Low Memory,Low,Resolved,Normal
+ALT00176,22-06-2026 12:03,192.168.1.20,Server,APP-SERVER-01,72,90,65,394,12.3,Latency Spike,Medium,Resolved,Abnormal
+ALT00177,22-06-2026 12:11,192.168.1.20,Server,APP-SERVER-01,7,43,56,13,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00178,22-06-2026 12:14,192.168.1.20,Server,APP-SERVER-01,11,36,65,6,0.3,Low CPU,Low,Healthy,Normal
+ALT00179,22-06-2026 12:15,192.168.1.20,Server,APP-SERVER-01,84,86,93,392,4,Replication Lag,High,Open,Abnormal
+ALT00180,22-06-2026 12:20,192.168.1.20,Server,APP-SERVER-01,91,89,63,484,13,Backend Unreachable,Critical,Open,Abnormal
+ALT00181,22-06-2026 12:22,192.168.1.20,Server,APP-SERVER-01,91,82,78,209,14.8,Agent Down,High,Investigating,Abnormal
+ALT00182,22-06-2026 12:28,192.168.1.20,Server,APP-SERVER-01,99,81,79,415,14.3,Link Down,Critical,Resolved,Abnormal
+ALT00183,22-06-2026 12:31,192.168.1.20,Server,APP-SERVER-01,24,50,44,22,0.4,Healthy,Low,Closed,Normal
+ALT00184,22-06-2026 12:33,192.168.1.20,Server,APP-SERVER-01,37,38,21,24,0.2,Low CPU,Low,Healthy,Normal
+ALT00185,22-06-2026 12:39,192.168.1.20,Server,APP-SERVER-01,17,29,28,10,0,Low CPU,Low,Healthy,Normal
+ALT00186,22-06-2026 12:40,192.168.1.20,Server,APP-SERVER-01,44,23,58,25,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00187,22-06-2026 12:43,192.168.1.20,Server,APP-SERVER-01,31,38,63,16,0.5,Healthy,Low,Closed,Normal
+ALT00188,22-06-2026 12:48,192.168.1.20,Server,APP-SERVER-01,33,29,54,16,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00189,22-06-2026 12:52,192.168.1.20,Server,APP-SERVER-01,84,84,78,478,8.3,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00190,22-06-2026 12:55,192.168.1.20,Server,APP-SERVER-01,43,23,36,4,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00191,22-06-2026 12:57,192.168.1.20,Server,APP-SERVER-01,12,33,25,11,0.1,Low Memory,Low,Closed,Normal
+ALT00192,22-06-2026 13:00,192.168.1.20,Server,APP-SERVER-01,19,43,42,2,0.2,Healthy,Low,Resolved,Normal
+ALT00193,22-06-2026 13:06,192.168.1.20,Server,APP-SERVER-01,81,77,61,243,18.7,Rule Violation,High,Open,Abnormal
+ALT00194,22-06-2026 13:09,192.168.1.20,Server,APP-SERVER-01,99,96,90,436,16.8,Latency Spike,Medium,Resolved,Abnormal
+ALT00195,22-06-2026 13:17,192.168.1.20,Server,APP-SERVER-01,6,31,33,10,0.3,Healthy,Low,Closed,Normal
+ALT00196,22-06-2026 13:24,192.168.1.20,Server,APP-SERVER-01,77,79,67,104,5.5,Latency Spike,Medium,Resolved,Abnormal
+ALT00197,22-06-2026 13:26,192.168.1.20,Server,APP-SERVER-01,89,87,61,403,10.8,DNS Resolution Failure,Critical,Investigating,Abnormal
+ALT00198,22-06-2026 13:29,192.168.1.20,Server,APP-SERVER-01,89,81,75,372,8.9,Port Scan Detect,High,Open,Abnormal
+ALT00199,22-06-2026 13:35,192.168.1.20,Server,APP-SERVER-01,87,86,92,363,1.4,RAID Degraded,Critical,Resolved,Abnormal
+ALT00200,22-06-2026 13:36,192.168.1.20,Server,APP-SERVER-01,21,16,42,5,0.2,Routine Check,Low,Closed,Normal
+ALT00201,22-06-2026 10:02,192.168.1.21,Server,DB-SERVER-01,26,23,22,23,0.3,Link Stable,Low,Closed,Normal
+ALT00202,22-06-2026 10:05,192.168.1.21,Server,DB-SERVER-01,34,59,50,12,0.4,Link Stable,Low,Healthy,Normal
+ALT00203,22-06-2026 10:13,192.168.1.21,Server,DB-SERVER-01,71,95,72,101,7,Disk Failure,Critical,Open,Abnormal
+ALT00204,22-06-2026 10:20,192.168.1.21,Server,DB-SERVER-01,35,31,22,13,0.1,Low Memory,Low,Healthy,Normal
+ALT00205,22-06-2026 10:26,192.168.1.21,Server,DB-SERVER-01,83,98,85,460,9.4,Malware Detected,High,Resolved,Abnormal
+ALT00206,22-06-2026 10:32,192.168.1.21,Server,DB-SERVER-01,36,38,53,18,0.4,Low CPU,Low,Closed,Normal
+ALT00207,22-06-2026 10:39,192.168.1.21,Server,DB-SERVER-01,87,79,80,132,2.5,High CPU Usage,Medium,Open,Abnormal
+ALT00208,22-06-2026 10:44,192.168.1.21,Server,DB-SERVER-01,32,25,64,29,0.2,Link Stable,Low,Healthy,Normal
+ALT00209,22-06-2026 10:50,192.168.1.21,Server,DB-SERVER-01,22,55,70,4,0,Low CPU,Low,Closed,Normal
+ALT00210,22-06-2026 10:57,192.168.1.21,Server,DB-SERVER-01,100,70,69,391,13.9,High CPU Usage,Medium,Resolved,Abnormal
+ALT00211,22-06-2026 10:58,192.168.1.21,Server,DB-SERVER-01,94,90,83,265,8.3,DB Connection Fail,Critical,Open,Abnormal
+ALT00212,22-06-2026 11:01,192.168.1.21,Server,DB-SERVER-01,28,43,68,5,0.3,Routine Check,Low,Closed,Normal
+ALT00213,22-06-2026 11:07,192.168.1.21,Server,DB-SERVER-01,77,100,67,93,15,Memory Leak,High,Resolved,Abnormal
+ALT00214,22-06-2026 11:14,192.168.1.21,Server,DB-SERVER-01,21,31,65,29,0.1,Healthy,Low,Closed,Normal
+ALT00215,22-06-2026 11:19,192.168.1.21,Server,DB-SERVER-01,17,22,28,5,0.2,Low CPU,Low,Closed,Normal
+ALT00216,22-06-2026 11:27,192.168.1.21,Server,DB-SERVER-01,25,57,42,5,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00217,22-06-2026 11:32,192.168.1.21,Server,DB-SERVER-01,45,26,70,24,0.3,Link Stable,Low,Healthy,Normal
+ALT00218,22-06-2026 11:36,192.168.1.21,Server,DB-SERVER-01,36,16,43,36,0.3,Traffic Normal,Low,Resolved,Normal
+ALT00219,22-06-2026 11:39,192.168.1.21,Server,DB-SERVER-01,9,34,45,31,0.3,Healthy,Low,Resolved,Normal
+ALT00220,22-06-2026 11:41,192.168.1.21,Server,DB-SERVER-01,90,72,88,318,13.9,Backend Unreachable,Critical,Open,Abnormal
+ALT00221,22-06-2026 11:44,192.168.1.21,Server,DB-SERVER-01,40,55,57,12,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00222,22-06-2026 11:51,192.168.1.21,Server,DB-SERVER-01,8,22,53,10,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00223,22-06-2026 11:57,192.168.1.21,Server,DB-SERVER-01,27,48,38,6,0.1,Traffic Normal,Low,Closed,Normal
+ALT00224,22-06-2026 12:02,192.168.1.21,Server,DB-SERVER-01,89,87,65,337,13.2,Latency Spike,Medium,Investigating,Abnormal
+ALT00225,22-06-2026 12:05,192.168.1.21,Server,DB-SERVER-01,43,36,56,3,0.4,Link Stable,Low,Healthy,Normal
+ALT00226,22-06-2026 12:07,192.168.1.21,Server,DB-SERVER-01,78,90,73,472,11.9,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00227,22-06-2026 12:15,192.168.1.21,Server,DB-SERVER-01,23,56,39,31,0.1,Low Memory,Low,Closed,Normal
+ALT00228,22-06-2026 12:22,192.168.1.21,Server,DB-SERVER-01,92,71,70,305,8.9,Rule Violation,High,Resolved,Abnormal
+ALT00229,22-06-2026 12:26,192.168.1.21,Server,DB-SERVER-01,80,97,80,455,19.8,Link Down,Critical,Open,Abnormal
+ALT00230,22-06-2026 12:33,192.168.1.21,Server,DB-SERVER-01,86,87,66,243,5.6,Malware Detected,High,Open,Abnormal
+ALT00231,22-06-2026 12:38,192.168.1.21,Server,DB-SERVER-01,11,18,38,25,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00232,22-06-2026 12:42,192.168.1.21,Server,DB-SERVER-01,25,51,66,21,0.1,Traffic Normal,Low,Healthy,Normal
+ALT00233,22-06-2026 12:50,192.168.1.21,Server,DB-SERVER-01,36,34,51,2,0,Low CPU,Low,Resolved,Normal
+ALT00234,22-06-2026 12:58,192.168.1.21,Server,DB-SERVER-01,42,37,23,4,0.1,Traffic Normal,Low,Closed,Normal
+ALT00235,22-06-2026 13:06,192.168.1.21,Server,DB-SERVER-01,97,73,87,148,17.8,Port Scan Detect,High,Open,Abnormal
+ALT00236,22-06-2026 13:13,192.168.1.21,Server,DB-SERVER-01,71,88,95,179,7.9,CPU Spike,Medium,Open,Abnormal
+ALT00237,22-06-2026 13:15,192.168.1.21,Server,DB-SERVER-01,94,87,77,399,13.9,Replication Lag,High,Open,Abnormal
+ALT00238,22-06-2026 13:18,192.168.1.21,Server,DB-SERVER-01,28,36,55,24,0.4,Low CPU,Low,Healthy,Normal
+ALT00239,22-06-2026 13:25,192.168.1.21,Server,DB-SERVER-01,7,23,65,22,0.4,Healthy,Low,Closed,Normal
+ALT00240,22-06-2026 13:33,192.168.1.21,Server,DB-SERVER-01,74,80,99,243,4.1,RAID Degraded,Critical,Open,Abnormal
+ALT00241,22-06-2026 13:39,192.168.1.21,Server,DB-SERVER-01,39,46,65,37,0.1,Low Memory,Low,Healthy,Normal
+ALT00242,22-06-2026 13:45,192.168.1.21,Server,DB-SERVER-01,83,88,79,487,18.1,Packet Loss,High,Open,Abnormal
+ALT00243,22-06-2026 13:53,192.168.1.21,Server,DB-SERVER-01,88,77,63,378,10.1,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00244,22-06-2026 13:56,192.168.1.21,Server,DB-SERVER-01,7,51,64,8,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00245,22-06-2026 14:02,192.168.1.21,Server,DB-SERVER-01,18,41,52,40,0.5,Low CPU,Low,Closed,Normal
+ALT00246,22-06-2026 14:03,192.168.1.21,Server,DB-SERVER-01,18,50,40,31,0.3,Low Memory,Low,Resolved,Normal
+ALT00247,22-06-2026 14:06,192.168.1.21,Server,DB-SERVER-01,26,49,42,17,0.3,Low Memory,Low,Healthy,Normal
+ALT00248,22-06-2026 14:10,192.168.1.21,Server,DB-SERVER-01,77,100,79,474,6.5,Latency Spike,Medium,Investigating,Abnormal
+ALT00249,22-06-2026 14:18,192.168.1.21,Server,DB-SERVER-01,87,99,77,227,3.3,Malware Detected,High,Resolved,Abnormal
+ALT00250,22-06-2026 14:25,192.168.1.21,Server,DB-SERVER-01,14,33,22,19,0.5,Heartbeat OK,Low,Healthy,Normal
+ALT00251,22-06-2026 10:06,192.168.1.30,Load Balancer,LB-01,21,45,33,13,0.4,Link Stable,Low,Resolved,Normal
+ALT00252,22-06-2026 10:11,192.168.1.30,Load Balancer,LB-01,77,77,63,422,18.2,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00253,22-06-2026 10:15,192.168.1.30,Load Balancer,LB-01,80,92,90,131,13.9,Disk Full,Critical,Investigating,Abnormal
+ALT00254,22-06-2026 10:16,192.168.1.30,Load Balancer,LB-01,31,56,50,31,0.3,Traffic Normal,Low,Resolved,Normal
+ALT00255,22-06-2026 10:22,192.168.1.30,Load Balancer,LB-01,99,94,65,413,11.9,Unauthorized Login,Critical,Open,Abnormal
+ALT00256,22-06-2026 10:25,192.168.1.30,Load Balancer,LB-01,16,17,45,32,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00257,22-06-2026 10:30,192.168.1.30,Load Balancer,LB-01,24,51,58,7,0.5,Healthy,Low,Resolved,Normal
+ALT00258,22-06-2026 10:35,192.168.1.30,Load Balancer,LB-01,39,48,51,9,0.4,Link Stable,Low,Resolved,Normal
+ALT00259,22-06-2026 10:40,192.168.1.30,Load Balancer,LB-01,80,75,89,411,5.9,Packet Loss,High,Investigating,Abnormal
+ALT00260,22-06-2026 10:41,192.168.1.30,Load Balancer,LB-01,23,51,63,13,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00261,22-06-2026 10:48,192.168.1.30,Load Balancer,LB-01,25,20,45,7,0.1,Low Memory,Low,Healthy,Normal
+ALT00262,22-06-2026 10:56,192.168.1.30,Load Balancer,LB-01,70,78,84,200,9.5,DB Connection Fail,Critical,Open,Abnormal
+ALT00263,22-06-2026 11:02,192.168.1.30,Load Balancer,LB-01,70,78,83,434,5.5,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00264,22-06-2026 11:10,192.168.1.30,Load Balancer,LB-01,91,86,79,433,3.2,CPU Spike,Medium,Open,Abnormal
+ALT00265,22-06-2026 11:16,192.168.1.30,Load Balancer,LB-01,13,45,29,30,0.4,Traffic Normal,Low,Closed,Normal
+ALT00266,22-06-2026 11:22,192.168.1.30,Load Balancer,LB-01,35,49,62,14,0.4,Low Memory,Low,Closed,Normal
+ALT00267,22-06-2026 11:24,192.168.1.30,Load Balancer,LB-01,28,19,56,8,0,Low Memory,Low,Closed,Normal
+ALT00268,22-06-2026 11:28,192.168.1.30,Load Balancer,LB-01,15,35,53,29,0.1,Traffic Normal,Low,Healthy,Normal
+ALT00269,22-06-2026 11:36,192.168.1.30,Load Balancer,LB-01,84,95,63,312,3.5,RAID Degraded,Critical,Resolved,Abnormal
+ALT00270,22-06-2026 11:44,192.168.1.30,Load Balancer,LB-01,34,58,39,2,0.2,Low Memory,Low,Healthy,Normal
+ALT00271,22-06-2026 11:48,192.168.1.30,Load Balancer,LB-01,32,37,64,5,0.3,Healthy,Low,Healthy,Normal
+ALT00272,22-06-2026 11:50,192.168.1.30,Load Balancer,LB-01,7,33,46,12,0.4,Low CPU,Low,Closed,Normal
+ALT00273,22-06-2026 11:57,192.168.1.30,Load Balancer,LB-01,84,97,84,272,2.5,CPU Spike,Medium,Investigating,Abnormal
+ALT00274,22-06-2026 12:03,192.168.1.30,Load Balancer,LB-01,82,86,68,452,19.6,Agent Down,High,Open,Abnormal
+ALT00275,22-06-2026 12:04,192.168.1.30,Load Balancer,LB-01,39,42,54,25,0.4,Low CPU,Low,Healthy,Normal
+ALT00276,22-06-2026 12:12,192.168.1.30,Load Balancer,LB-01,76,99,67,96,16.4,Memory Leak,High,Resolved,Abnormal
+ALT00277,22-06-2026 12:13,192.168.1.30,Load Balancer,LB-01,73,89,62,308,12.4,Rule Violation,High,Open,Abnormal
+ALT00278,22-06-2026 12:17,192.168.1.30,Load Balancer,LB-01,33,29,54,14,0.4,Low CPU,Low,Healthy,Normal
+ALT00279,22-06-2026 12:20,192.168.1.30,Load Balancer,LB-01,19,51,40,37,0.3,Routine Check,Low,Closed,Normal
+ALT00280,22-06-2026 12:26,192.168.1.30,Load Balancer,LB-01,91,86,74,291,6.7,Link Down,Critical,Open,Abnormal
+ALT00281,22-06-2026 12:29,192.168.1.30,Load Balancer,LB-01,40,46,23,23,0.5,Low CPU,Low,Closed,Normal
+ALT00282,22-06-2026 12:36,192.168.1.30,Load Balancer,LB-01,31,41,29,20,0.2,Routine Check,Low,Closed,Normal
+ALT00283,22-06-2026 12:44,192.168.1.30,Load Balancer,LB-01,79,97,69,492,9.8,DB Connection Fail,Critical,Open,Abnormal
+ALT00284,22-06-2026 12:51,192.168.1.30,Load Balancer,LB-01,38,23,44,16,0.1,Low Memory,Low,Resolved,Normal
+ALT00285,22-06-2026 12:53,192.168.1.30,Load Balancer,LB-01,28,20,54,13,0,Heartbeat OK,Low,Resolved,Normal
+ALT00286,22-06-2026 12:54,192.168.1.30,Load Balancer,LB-01,42,57,55,14,0.2,Traffic Normal,Low,Resolved,Normal
+ALT00287,22-06-2026 12:59,192.168.1.30,Load Balancer,LB-01,18,27,67,8,0.4,Healthy,Low,Resolved,Normal
+ALT00288,22-06-2026 13:03,192.168.1.30,Load Balancer,LB-01,18,40,35,36,0.2,Link Stable,Low,Resolved,Normal
+ALT00289,22-06-2026 13:10,192.168.1.30,Load Balancer,LB-01,27,34,36,24,0.3,Link Stable,Low,Resolved,Normal
+ALT00290,22-06-2026 13:18,192.168.1.30,Load Balancer,LB-01,94,96,80,184,8,DNS Resolution Failure,Critical,Resolved,Abnormal
+ALT00291,22-06-2026 13:19,192.168.1.30,Load Balancer,LB-01,14,16,36,36,0.5,Traffic Normal,Low,Closed,Normal
+ALT00292,22-06-2026 13:26,192.168.1.30,Load Balancer,LB-01,80,77,84,371,16.8,Disk Failure,Critical,Resolved,Abnormal
+ALT00293,22-06-2026 13:32,192.168.1.30,Load Balancer,LB-01,100,93,91,315,4.2,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00294,22-06-2026 13:35,192.168.1.30,Load Balancer,LB-01,85,75,94,408,19.2,Agent Down,High,Open,Abnormal
+ALT00295,22-06-2026 13:37,192.168.1.30,Load Balancer,LB-01,8,15,46,9,0.4,Link Stable,Low,Healthy,Normal
+ALT00296,22-06-2026 13:39,192.168.1.30,Load Balancer,LB-01,18,47,49,24,0,Healthy,Low,Closed,Normal
+ALT00297,22-06-2026 13:47,192.168.1.30,Load Balancer,LB-01,5,49,55,27,0,Healthy,Low,Closed,Normal
+ALT00298,22-06-2026 13:52,192.168.1.30,Load Balancer,LB-01,6,47,64,28,0.4,Routine Check,Low,Healthy,Normal
+ALT00299,22-06-2026 13:54,192.168.1.30,Load Balancer,LB-01,14,30,32,40,0.3,Low Memory,Low,Resolved,Normal
+ALT00300,22-06-2026 13:59,192.168.1.30,Load Balancer,LB-01,28,40,49,37,0.1,Healthy,Low,Closed,Normal
+ALT00301,22-06-2026 10:04,192.168.1.40,IDS Sensor,IDS-01,90,97,62,127,8.7,Rule Violation,High,Resolved,Abnormal
+ALT00302,22-06-2026 10:12,192.168.1.40,IDS Sensor,IDS-01,92,75,65,335,17.1,Port Scan Detect,High,Open,Abnormal
+ALT00303,22-06-2026 10:14,192.168.1.40,IDS Sensor,IDS-01,19,28,64,37,0.2,Healthy,Low,Healthy,Normal
+ALT00304,22-06-2026 10:16,192.168.1.40,IDS Sensor,IDS-01,39,51,62,3,0.1,Routine Check,Low,Resolved,Normal
+ALT00305,22-06-2026 10:17,192.168.1.40,IDS Sensor,IDS-01,14,60,45,5,0.1,Low Memory,Low,Closed,Normal
+ALT00306,22-06-2026 10:21,192.168.1.40,IDS Sensor,IDS-01,29,58,54,22,0.2,Heartbeat OK,Low,Closed,Normal
+ALT00307,22-06-2026 10:24,192.168.1.40,IDS Sensor,IDS-01,10,47,67,23,0,Link Stable,Low,Resolved,Normal
+ALT00308,22-06-2026 10:28,192.168.1.40,IDS Sensor,IDS-01,43,54,58,26,0.5,Routine Check,Low,Resolved,Normal
+ALT00309,22-06-2026 10:29,192.168.1.40,IDS Sensor,IDS-01,33,46,34,23,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00310,22-06-2026 10:36,192.168.1.40,IDS Sensor,IDS-01,91,82,65,475,12.8,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00311,22-06-2026 10:38,192.168.1.40,IDS Sensor,IDS-01,82,92,100,158,15.1,Link Down,Critical,Open,Abnormal
+ALT00312,22-06-2026 10:44,192.168.1.40,IDS Sensor,IDS-01,100,79,88,264,15.5,Port Scan Detect,High,Open,Abnormal
+ALT00313,22-06-2026 10:47,192.168.1.40,IDS Sensor,IDS-01,84,87,95,342,8.8,Disk Full,Critical,Open,Abnormal
+ALT00314,22-06-2026 10:49,192.168.1.40,IDS Sensor,IDS-01,89,89,80,277,1.2,Rule Violation,High,Resolved,Abnormal
+ALT00315,22-06-2026 10:56,192.168.1.40,IDS Sensor,IDS-01,40,30,56,34,0.1,Link Stable,Low,Resolved,Normal
+ALT00316,22-06-2026 10:59,192.168.1.40,IDS Sensor,IDS-01,78,85,69,112,4.2,Latency Spike,Medium,Open,Abnormal
+ALT00317,22-06-2026 11:06,192.168.1.40,IDS Sensor,IDS-01,81,78,75,449,12.9,Rule Violation,High,Investigating,Abnormal
+ALT00318,22-06-2026 11:14,192.168.1.40,IDS Sensor,IDS-01,70,100,85,250,17,Latency Spike,Medium,Resolved,Abnormal
+ALT00319,22-06-2026 11:20,192.168.1.40,IDS Sensor,IDS-01,43,23,39,21,0.3,Low CPU,Low,Closed,Normal
+ALT00320,22-06-2026 11:24,192.168.1.40,IDS Sensor,IDS-01,30,35,38,32,0.5,Traffic Normal,Low,Healthy,Normal
+ALT00321,22-06-2026 11:30,192.168.1.40,IDS Sensor,IDS-01,81,73,96,182,12.3,CPU Spike,Medium,Investigating,Abnormal
+ALT00322,22-06-2026 11:31,192.168.1.40,IDS Sensor,IDS-01,18,43,38,5,0.4,Low CPU,Low,Resolved,Normal
+ALT00323,22-06-2026 11:39,192.168.1.40,IDS Sensor,IDS-01,77,78,69,446,9,Latency Spike,Medium,Resolved,Abnormal
+ALT00324,22-06-2026 11:41,192.168.1.40,IDS Sensor,IDS-01,35,52,45,35,0.3,Low Memory,Low,Closed,Normal
+ALT00325,22-06-2026 11:48,192.168.1.40,IDS Sensor,IDS-01,28,59,54,39,0.3,Heartbeat OK,Low,Healthy,Normal
+ALT00326,22-06-2026 11:50,192.168.1.40,IDS Sensor,IDS-01,27,25,61,40,0,Link Stable,Low,Closed,Normal
+ALT00327,22-06-2026 11:57,192.168.1.40,IDS Sensor,IDS-01,32,21,20,7,0.1,Routine Check,Low,Closed,Normal
+ALT00328,22-06-2026 12:01,192.168.1.40,IDS Sensor,IDS-01,34,58,57,33,0.1,Low CPU,Low,Healthy,Normal
+ALT00329,22-06-2026 12:09,192.168.1.40,IDS Sensor,IDS-01,99,100,65,139,16.8,Disk Full,Critical,Investigating,Abnormal
+ALT00330,22-06-2026 12:15,192.168.1.40,IDS Sensor,IDS-01,95,76,93,327,7.6,Replication Lag,High,Open,Abnormal
+ALT00331,22-06-2026 12:23,192.168.1.40,IDS Sensor,IDS-01,25,19,39,3,0.4,Low CPU,Low,Healthy,Normal
+ALT00332,22-06-2026 12:24,192.168.1.40,IDS Sensor,IDS-01,11,58,30,16,0.3,Link Stable,Low,Closed,Normal
+ALT00333,22-06-2026 12:27,192.168.1.40,IDS Sensor,IDS-01,100,84,74,488,8.7,Disk Full,Critical,Investigating,Abnormal
+ALT00334,22-06-2026 12:30,192.168.1.40,IDS Sensor,IDS-01,30,16,67,40,0.4,Low CPU,Low,Resolved,Normal
+ALT00335,22-06-2026 12:37,192.168.1.40,IDS Sensor,IDS-01,76,78,64,375,2.9,Disk Failure,Critical,Investigating,Abnormal
+ALT00336,22-06-2026 12:43,192.168.1.40,IDS Sensor,IDS-01,73,78,91,350,19.4,Replication Lag,High,Open,Abnormal
+ALT00337,22-06-2026 12:50,192.168.1.40,IDS Sensor,IDS-01,12,37,42,30,0.3,Low Memory,Low,Closed,Normal
+ALT00338,22-06-2026 12:55,192.168.1.40,IDS Sensor,IDS-01,10,58,28,21,0.1,Low Memory,Low,Resolved,Normal
+ALT00339,22-06-2026 12:57,192.168.1.40,IDS Sensor,IDS-01,86,82,86,385,3.6,Link Down,Critical,Resolved,Abnormal
+ALT00340,22-06-2026 13:04,192.168.1.40,IDS Sensor,IDS-01,92,99,71,364,4.2,Agent Down,High,Open,Abnormal
+ALT00341,22-06-2026 13:07,192.168.1.40,IDS Sensor,IDS-01,89,71,82,84,10.2,Replication Lag,High,Investigating,Abnormal
+ALT00342,22-06-2026 13:14,192.168.1.40,IDS Sensor,IDS-01,36,41,63,32,0.2,Low Memory,Low,Resolved,Normal
+ALT00343,22-06-2026 13:22,192.168.1.40,IDS Sensor,IDS-01,70,95,74,229,1.6,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00344,22-06-2026 13:27,192.168.1.40,IDS Sensor,IDS-01,88,93,91,361,10.7,Replication Lag,High,Open,Abnormal
+ALT00345,22-06-2026 13:32,192.168.1.40,IDS Sensor,IDS-01,28,49,68,3,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00346,22-06-2026 13:36,192.168.1.40,IDS Sensor,IDS-01,20,34,22,29,0.1,Healthy,Low,Healthy,Normal
+ALT00347,22-06-2026 13:44,192.168.1.40,IDS Sensor,IDS-01,20,28,67,38,0.3,Healthy,Low,Closed,Normal
+ALT00348,22-06-2026 13:51,192.168.1.40,IDS Sensor,IDS-01,95,76,73,492,2.1,Link Down,Critical,Open,Abnormal
+ALT00349,22-06-2026 13:56,192.168.1.40,IDS Sensor,IDS-01,25,60,38,19,0.3,Traffic Normal,Low,Closed,Normal
+ALT00350,22-06-2026 13:58,192.168.1.40,IDS Sensor,IDS-01,99,71,77,415,3.4,Disk Full,Critical,Investigating,Abnormal
+ALT00351,22-06-2026 10:04,192.168.1.50,Cloud Instance,EC2-WEB-01,96,77,85,330,3.7,Backend Unreachable,Critical,Open,Abnormal
+ALT00352,22-06-2026 10:11,192.168.1.50,Cloud Instance,EC2-WEB-01,90,95,65,286,10.8,Rule Violation,High,Open,Abnormal
+ALT00353,22-06-2026 10:17,192.168.1.50,Cloud Instance,EC2-WEB-01,25,52,20,6,0.4,Low CPU,Low,Resolved,Normal
+ALT00354,22-06-2026 10:23,192.168.1.50,Cloud Instance,EC2-WEB-01,39,40,33,28,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00355,22-06-2026 10:28,192.168.1.50,Cloud Instance,EC2-WEB-01,80,87,96,146,11.8,Latency Spike,Medium,Resolved,Abnormal
+ALT00356,22-06-2026 10:34,192.168.1.50,Cloud Instance,EC2-WEB-01,8,17,26,30,0,Heartbeat OK,Low,Healthy,Normal
+ALT00357,22-06-2026 10:42,192.168.1.50,Cloud Instance,EC2-WEB-01,17,59,28,20,0.1,Low CPU,Low,Resolved,Normal
+ALT00358,22-06-2026 10:44,192.168.1.50,Cloud Instance,EC2-WEB-01,10,38,62,11,0,Routine Check,Low,Closed,Normal
+ALT00359,22-06-2026 10:49,192.168.1.50,Cloud Instance,EC2-WEB-01,19,42,61,6,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00360,22-06-2026 10:53,192.168.1.50,Cloud Instance,EC2-WEB-01,42,29,53,29,0,Traffic Normal,Low,Closed,Normal
+ALT00361,22-06-2026 10:59,192.168.1.50,Cloud Instance,EC2-WEB-01,32,59,28,31,0,Heartbeat OK,Low,Resolved,Normal
+ALT00362,22-06-2026 11:01,192.168.1.50,Cloud Instance,EC2-WEB-01,11,35,43,20,0.1,Healthy,Low,Healthy,Normal
+ALT00363,22-06-2026 11:04,192.168.1.50,Cloud Instance,EC2-WEB-01,70,89,70,305,7.7,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00364,22-06-2026 11:07,192.168.1.50,Cloud Instance,EC2-WEB-01,33,28,25,7,0.1,Low Memory,Low,Healthy,Normal
+ALT00365,22-06-2026 11:14,192.168.1.50,Cloud Instance,EC2-WEB-01,80,95,68,206,6.3,Disk Full,Critical,Open,Abnormal
+ALT00366,22-06-2026 11:18,192.168.1.50,Cloud Instance,EC2-WEB-01,43,33,69,2,0.4,Low Memory,Low,Closed,Normal
+ALT00367,22-06-2026 11:23,192.168.1.50,Cloud Instance,EC2-WEB-01,76,93,85,231,13.3,RAID Degraded,Critical,Investigating,Abnormal
+ALT00368,22-06-2026 11:31,192.168.1.50,Cloud Instance,EC2-WEB-01,85,90,98,116,11,DB Connection Fail,Critical,Open,Abnormal
+ALT00369,22-06-2026 11:37,192.168.1.50,Cloud Instance,EC2-WEB-01,29,51,46,24,0.3,Traffic Normal,Low,Healthy,Normal
+ALT00370,22-06-2026 11:45,192.168.1.50,Cloud Instance,EC2-WEB-01,9,16,57,5,0,Heartbeat OK,Low,Healthy,Normal
+ALT00371,22-06-2026 11:46,192.168.1.50,Cloud Instance,EC2-WEB-01,30,47,38,33,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00372,22-06-2026 11:53,192.168.1.50,Cloud Instance,EC2-WEB-01,87,89,69,222,2.6,Agent Down,High,Open,Abnormal
+ALT00373,22-06-2026 11:57,192.168.1.50,Cloud Instance,EC2-WEB-01,39,35,45,38,0.3,Traffic Normal,Low,Closed,Normal
+ALT00374,22-06-2026 11:59,192.168.1.50,Cloud Instance,EC2-WEB-01,93,100,75,109,5.6,Disk Full,Critical,Resolved,Abnormal
+ALT00375,22-06-2026 12:01,192.168.1.50,Cloud Instance,EC2-WEB-01,8,34,62,12,0.1,Low Memory,Low,Closed,Normal
+ALT00376,22-06-2026 12:04,192.168.1.50,Cloud Instance,EC2-WEB-01,36,37,53,34,0.4,Traffic Normal,Low,Closed,Normal
+ALT00377,22-06-2026 12:09,192.168.1.50,Cloud Instance,EC2-WEB-01,93,94,77,455,17.8,Link Down,Critical,Open,Abnormal
+ALT00378,22-06-2026 12:15,192.168.1.50,Cloud Instance,EC2-WEB-01,38,19,36,37,0.3,Routine Check,Low,Resolved,Normal
+ALT00379,22-06-2026 12:23,192.168.1.50,Cloud Instance,EC2-WEB-01,36,51,30,24,0.1,Healthy,Low,Healthy,Normal
+ALT00380,22-06-2026 12:25,192.168.1.50,Cloud Instance,EC2-WEB-01,70,71,60,205,1.9,RAID Degraded,Critical,Open,Abnormal
+ALT00381,22-06-2026 12:32,192.168.1.50,Cloud Instance,EC2-WEB-01,7,50,65,27,0.1,Traffic Normal,Low,Healthy,Normal
+ALT00382,22-06-2026 12:39,192.168.1.50,Cloud Instance,EC2-WEB-01,22,19,56,24,0.1,Routine Check,Low,Closed,Normal
+ALT00383,22-06-2026 12:40,192.168.1.50,Cloud Instance,EC2-WEB-01,71,100,85,115,17.7,RAID Degraded,Critical,Open,Abnormal
+ALT00384,22-06-2026 12:45,192.168.1.50,Cloud Instance,EC2-WEB-01,84,70,83,182,6.5,Agent Down,High,Open,Abnormal
+ALT00385,22-06-2026 12:49,192.168.1.50,Cloud Instance,EC2-WEB-01,36,27,66,35,0.4,Low Memory,Low,Healthy,Normal
+ALT00386,22-06-2026 12:52,192.168.1.50,Cloud Instance,EC2-WEB-01,70,77,94,257,13.1,Disk Full,Critical,Open,Abnormal
+ALT00387,22-06-2026 12:58,192.168.1.50,Cloud Instance,EC2-WEB-01,97,93,79,133,4.9,CPU Spike,Medium,Investigating,Abnormal
+ALT00388,22-06-2026 13:05,192.168.1.50,Cloud Instance,EC2-WEB-01,14,60,37,6,0,Healthy,Low,Healthy,Normal
+ALT00389,22-06-2026 13:12,192.168.1.50,Cloud Instance,EC2-WEB-01,34,20,57,7,0.3,Routine Check,Low,Closed,Normal
+ALT00390,22-06-2026 13:19,192.168.1.50,Cloud Instance,EC2-WEB-01,71,83,68,201,6.5,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00391,22-06-2026 13:26,192.168.1.50,Cloud Instance,EC2-WEB-01,25,35,48,18,0.1,Link Stable,Low,Healthy,Normal
+ALT00392,22-06-2026 13:29,192.168.1.50,Cloud Instance,EC2-WEB-01,11,24,26,11,0.2,Low Memory,Low,Resolved,Normal
+ALT00393,22-06-2026 13:36,192.168.1.50,Cloud Instance,EC2-WEB-01,100,94,73,311,6.9,Malware Detected,High,Open,Abnormal
+ALT00394,22-06-2026 13:38,192.168.1.50,Cloud Instance,EC2-WEB-01,96,92,98,100,5.1,Latency Spike,Medium,Open,Abnormal
+ALT00395,22-06-2026 13:41,192.168.1.50,Cloud Instance,EC2-WEB-01,100,81,85,342,1.9,DB Connection Fail,Critical,Open,Abnormal
+ALT00396,22-06-2026 13:46,192.168.1.50,Cloud Instance,EC2-WEB-01,6,40,48,36,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00397,22-06-2026 13:48,192.168.1.50,Cloud Instance,EC2-WEB-01,13,22,20,4,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00398,22-06-2026 13:51,192.168.1.50,Cloud Instance,EC2-WEB-01,81,91,100,410,2.6,CPU Spike,Medium,Open,Abnormal
+ALT00399,22-06-2026 13:53,192.168.1.50,Cloud Instance,EC2-WEB-01,76,98,88,494,3.4,Rule Violation,High,Open,Abnormal
+ALT00400,22-06-2026 13:55,192.168.1.50,Cloud Instance,EC2-WEB-01,71,75,96,301,16.6,Replication Lag,High,Resolved,Abnormal
+ALT00401,22-06-2026 10:08,192.168.1.51,Cloud Instance,EC2-API-01,75,81,73,175,6.2,Disk Full,Critical,Resolved,Abnormal
+ALT00402,22-06-2026 10:11,192.168.1.51,Cloud Instance,EC2-API-01,90,79,91,290,17.8,DB Connection Fail,Critical,Resolved,Abnormal
+ALT00403,22-06-2026 10:12,192.168.1.51,Cloud Instance,EC2-API-01,74,83,72,409,17.8,CPU Spike,Medium,Investigating,Abnormal
+ALT00404,22-06-2026 10:13,192.168.1.51,Cloud Instance,EC2-API-01,27,45,54,32,0.2,Heartbeat OK,Low,Closed,Normal
+ALT00405,22-06-2026 10:19,192.168.1.51,Cloud Instance,EC2-API-01,70,80,98,192,1.6,High CPU Usage,Medium,Open,Abnormal
+ALT00406,22-06-2026 10:20,192.168.1.51,Cloud Instance,EC2-API-01,38,37,69,38,0.5,Low CPU,Low,Healthy,Normal
+ALT00407,22-06-2026 10:22,192.168.1.51,Cloud Instance,EC2-API-01,78,87,63,471,19.9,DB Connection Fail,Critical,Investigating,Abnormal
+ALT00408,22-06-2026 10:29,192.168.1.51,Cloud Instance,EC2-API-01,75,77,97,242,16.3,High CPU Usage,Medium,Open,Abnormal
+ALT00409,22-06-2026 10:30,192.168.1.51,Cloud Instance,EC2-API-01,41,51,29,37,0.5,Routine Check,Low,Resolved,Normal
+ALT00410,22-06-2026 10:35,192.168.1.51,Cloud Instance,EC2-API-01,72,71,74,388,5.2,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00411,22-06-2026 10:36,192.168.1.51,Cloud Instance,EC2-API-01,95,74,81,447,4.4,Disk Failure,Critical,Open,Abnormal
+ALT00412,22-06-2026 10:37,192.168.1.51,Cloud Instance,EC2-API-01,92,99,69,476,3.1,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00413,22-06-2026 10:39,192.168.1.51,Cloud Instance,EC2-API-01,88,73,81,234,7.1,CPU Spike,Medium,Investigating,Abnormal
+ALT00414,22-06-2026 10:46,192.168.1.51,Cloud Instance,EC2-API-01,25,26,65,36,0.3,Low CPU,Low,Closed,Normal
+ALT00415,22-06-2026 10:52,192.168.1.51,Cloud Instance,EC2-API-01,96,75,84,237,14.9,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00416,22-06-2026 10:55,192.168.1.51,Cloud Instance,EC2-API-01,100,92,96,280,17.2,Port Scan Detect,High,Open,Abnormal
+ALT00417,22-06-2026 10:58,192.168.1.51,Cloud Instance,EC2-API-01,44,29,60,37,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00418,22-06-2026 11:01,192.168.1.51,Cloud Instance,EC2-API-01,77,81,80,165,13.1,Rule Violation,High,Open,Abnormal
+ALT00419,22-06-2026 11:07,192.168.1.51,Cloud Instance,EC2-API-01,18,30,64,5,0.2,Routine Check,Low,Healthy,Normal
+ALT00420,22-06-2026 11:08,192.168.1.51,Cloud Instance,EC2-API-01,93,83,70,291,10.4,Replication Lag,High,Resolved,Abnormal
+ALT00421,22-06-2026 11:14,192.168.1.51,Cloud Instance,EC2-API-01,35,51,61,15,0.1,Healthy,Low,Healthy,Normal
+ALT00422,22-06-2026 11:15,192.168.1.51,Cloud Instance,EC2-API-01,78,100,66,117,7.5,Backend Unreachable,Critical,Resolved,Abnormal
+ALT00423,22-06-2026 11:18,192.168.1.51,Cloud Instance,EC2-API-01,10,36,58,40,0.4,Low Memory,Low,Closed,Normal
+ALT00424,22-06-2026 11:19,192.168.1.51,Cloud Instance,EC2-API-01,15,53,47,11,0,Link Stable,Low,Resolved,Normal
+ALT00425,22-06-2026 11:23,192.168.1.51,Cloud Instance,EC2-API-01,40,49,36,19,0.1,Low CPU,Low,Healthy,Normal
+ALT00426,22-06-2026 11:24,192.168.1.51,Cloud Instance,EC2-API-01,96,85,69,107,7.9,Agent Down,High,Resolved,Abnormal
+ALT00427,22-06-2026 11:26,192.168.1.51,Cloud Instance,EC2-API-01,76,73,61,185,4.2,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00428,22-06-2026 11:28,192.168.1.51,Cloud Instance,EC2-API-01,24,40,50,32,0.4,Healthy,Low,Resolved,Normal
+ALT00429,22-06-2026 11:30,192.168.1.51,Cloud Instance,EC2-API-01,16,38,44,24,0.1,Low CPU,Low,Healthy,Normal
+ALT00430,22-06-2026 11:35,192.168.1.51,Cloud Instance,EC2-API-01,19,32,56,4,0.1,Routine Check,Low,Closed,Normal
+ALT00431,22-06-2026 11:37,192.168.1.51,Cloud Instance,EC2-API-01,95,87,86,467,12.2,Malware Detected,High,Open,Abnormal
+ALT00432,22-06-2026 11:44,192.168.1.51,Cloud Instance,EC2-API-01,39,58,50,37,0.4,Low CPU,Low,Resolved,Normal
+ALT00433,22-06-2026 11:49,192.168.1.51,Cloud Instance,EC2-API-01,86,88,93,489,11.9,Unauthorized Login,Critical,Investigating,Abnormal
+ALT00434,22-06-2026 11:51,192.168.1.51,Cloud Instance,EC2-API-01,16,25,33,13,0.1,Low CPU,Low,Resolved,Normal
+ALT00435,22-06-2026 11:53,192.168.1.51,Cloud Instance,EC2-API-01,17,55,29,39,0.1,Low CPU,Low,Closed,Normal
+ALT00436,22-06-2026 11:55,192.168.1.51,Cloud Instance,EC2-API-01,82,87,80,221,10.9,Agent Down,High,Open,Abnormal
+ALT00437,22-06-2026 12:02,192.168.1.51,Cloud Instance,EC2-API-01,74,88,97,378,15.4,Link Down,Critical,Open,Abnormal
+ALT00438,22-06-2026 12:04,192.168.1.51,Cloud Instance,EC2-API-01,23,49,42,27,0.1,Healthy,Low,Closed,Normal
+ALT00439,22-06-2026 12:12,192.168.1.51,Cloud Instance,EC2-API-01,7,26,37,26,0.1,Low CPU,Low,Closed,Normal
+ALT00440,22-06-2026 12:19,192.168.1.51,Cloud Instance,EC2-API-01,92,77,63,461,10,Backend Unreachable,Critical,Open,Abnormal
+ALT00441,22-06-2026 12:25,192.168.1.51,Cloud Instance,EC2-API-01,79,78,91,436,14,Latency Spike,Medium,Investigating,Abnormal
+ALT00442,22-06-2026 12:28,192.168.1.51,Cloud Instance,EC2-API-01,94,96,80,217,14.8,Replication Lag,High,Open,Abnormal
+ALT00443,22-06-2026 12:32,192.168.1.51,Cloud Instance,EC2-API-01,31,46,68,34,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00444,22-06-2026 12:35,192.168.1.51,Cloud Instance,EC2-API-01,82,74,93,371,1.6,RAID Degraded,Critical,Investigating,Abnormal
+ALT00445,22-06-2026 12:39,192.168.1.51,Cloud Instance,EC2-API-01,7,44,23,24,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00446,22-06-2026 12:45,192.168.1.51,Cloud Instance,EC2-API-01,30,55,27,2,0.1,Low Memory,Low,Resolved,Normal
+ALT00447,22-06-2026 12:53,192.168.1.51,Cloud Instance,EC2-API-01,88,87,82,256,4.1,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00448,22-06-2026 12:55,192.168.1.51,Cloud Instance,EC2-API-01,71,75,96,479,19.3,CPU Spike,Medium,Investigating,Abnormal
+ALT00449,22-06-2026 12:59,192.168.1.51,Cloud Instance,EC2-API-01,31,47,21,1,0.2,Routine Check,Low,Healthy,Normal
+ALT00450,22-06-2026 13:02,192.168.1.51,Cloud Instance,EC2-API-01,19,31,58,20,0.4,Healthy,Low,Closed,Normal
+ALT00451,22-06-2026 10:05,192.168.1.60,Storage Device,NAS-01,27,44,36,14,0.2,Low CPU,Low,Closed,Normal
+ALT00452,22-06-2026 10:12,192.168.1.60,Storage Device,NAS-01,37,57,43,36,0.3,Healthy,Low,Closed,Normal
+ALT00453,22-06-2026 10:17,192.168.1.60,Storage Device,NAS-01,85,72,81,221,13.2,Packet Loss,High,Open,Abnormal
+ALT00454,22-06-2026 10:22,192.168.1.60,Storage Device,NAS-01,24,27,29,34,0.4,Link Stable,Low,Healthy,Normal
+ALT00455,22-06-2026 10:29,192.168.1.60,Storage Device,NAS-01,13,16,61,32,0.5,Link Stable,Low,Resolved,Normal
+ALT00456,22-06-2026 10:36,192.168.1.60,Storage Device,NAS-01,7,52,65,37,0.4,Link Stable,Low,Resolved,Normal
+ALT00457,22-06-2026 10:40,192.168.1.60,Storage Device,NAS-01,35,57,42,33,0.2,Link Stable,Low,Healthy,Normal
+ALT00458,22-06-2026 10:43,192.168.1.60,Storage Device,NAS-01,74,93,76,451,16.4,DNS Resolution Failure,Critical,Investigating,Abnormal
+ALT00459,22-06-2026 10:49,192.168.1.60,Storage Device,NAS-01,27,29,67,20,0.2,Traffic Normal,Low,Resolved,Normal
+ALT00460,22-06-2026 10:55,192.168.1.60,Storage Device,NAS-01,84,97,67,320,2,Latency Spike,Medium,Open,Abnormal
+ALT00461,22-06-2026 11:03,192.168.1.60,Storage Device,NAS-01,12,58,44,34,0.1,Low Memory,Low,Healthy,Normal
+ALT00462,22-06-2026 11:06,192.168.1.60,Storage Device,NAS-01,80,83,96,314,3.7,Disk Failure,Critical,Investigating,Abnormal
+ALT00463,22-06-2026 11:08,192.168.1.60,Storage Device,NAS-01,16,35,60,4,0,Link Stable,Low,Resolved,Normal
+ALT00464,22-06-2026 11:12,192.168.1.60,Storage Device,NAS-01,41,25,51,6,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00465,22-06-2026 11:19,192.168.1.60,Storage Device,NAS-01,29,15,22,35,0.1,Low CPU,Low,Resolved,Normal
+ALT00466,22-06-2026 11:20,192.168.1.60,Storage Device,NAS-01,38,27,21,1,0.3,Heartbeat OK,Low,Healthy,Normal
+ALT00467,22-06-2026 11:24,192.168.1.60,Storage Device,NAS-01,24,23,26,25,0.3,Routine Check,Low,Resolved,Normal
+ALT00468,22-06-2026 11:27,192.168.1.60,Storage Device,NAS-01,79,100,78,313,14.8,Unauthorized Login,Critical,Open,Abnormal
+ALT00469,22-06-2026 11:34,192.168.1.60,Storage Device,NAS-01,26,46,42,13,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00470,22-06-2026 11:35,192.168.1.60,Storage Device,NAS-01,76,93,61,381,10.6,Link Down,Critical,Open,Abnormal
+ALT00471,22-06-2026 11:41,192.168.1.60,Storage Device,NAS-01,7,39,60,17,0.4,Heartbeat OK,Low,Closed,Normal
+ALT00472,22-06-2026 11:42,192.168.1.60,Storage Device,NAS-01,11,56,21,4,0.3,Healthy,Low,Resolved,Normal
+ALT00473,22-06-2026 11:50,192.168.1.60,Storage Device,NAS-01,78,85,69,185,14.2,Agent Down,High,Open,Abnormal
+ALT00474,22-06-2026 11:55,192.168.1.60,Storage Device,NAS-01,38,32,59,39,0.4,Healthy,Low,Resolved,Normal
+ALT00475,22-06-2026 11:57,192.168.1.60,Storage Device,NAS-01,12,33,27,7,0.2,Low Memory,Low,Closed,Normal
+ALT00476,22-06-2026 12:01,192.168.1.60,Storage Device,NAS-01,38,27,42,27,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00477,22-06-2026 12:09,192.168.1.60,Storage Device,NAS-01,35,36,35,1,0,Link Stable,Low,Healthy,Normal
+ALT00478,22-06-2026 12:11,192.168.1.60,Storage Device,NAS-01,36,24,25,33,0,Link Stable,Low,Closed,Normal
+ALT00479,22-06-2026 12:13,192.168.1.60,Storage Device,NAS-01,19,44,38,17,0.2,Link Stable,Low,Healthy,Normal
+ALT00480,22-06-2026 12:16,192.168.1.60,Storage Device,NAS-01,23,38,63,21,0.2,Heartbeat OK,Low,Healthy,Normal
+ALT00481,22-06-2026 12:18,192.168.1.60,Storage Device,NAS-01,5,23,62,11,0.2,Healthy,Low,Resolved,Normal
+ALT00482,22-06-2026 12:23,192.168.1.60,Storage Device,NAS-01,28,36,31,8,0.2,Healthy,Low,Resolved,Normal
+ALT00483,22-06-2026 12:28,192.168.1.60,Storage Device,NAS-01,35,41,61,11,0.1,Link Stable,Low,Closed,Normal
+ALT00484,22-06-2026 12:29,192.168.1.60,Storage Device,NAS-01,15,21,46,38,0.2,Heartbeat OK,Low,Closed,Normal
+ALT00485,22-06-2026 12:37,192.168.1.60,Storage Device,NAS-01,94,81,99,94,17.4,CPU Spike,Medium,Investigating,Abnormal
+ALT00486,22-06-2026 12:45,192.168.1.60,Storage Device,NAS-01,31,43,22,5,0.1,Healthy,Low,Resolved,Normal
+ALT00487,22-06-2026 12:46,192.168.1.60,Storage Device,NAS-01,38,51,66,37,0.1,Link Stable,Low,Closed,Normal
+ALT00488,22-06-2026 12:52,192.168.1.60,Storage Device,NAS-01,44,21,47,16,0.2,Link Stable,Low,Closed,Normal
+ALT00489,22-06-2026 12:59,192.168.1.60,Storage Device,NAS-01,98,89,63,85,13.2,Agent Down,High,Investigating,Abnormal
+ALT00490,22-06-2026 13:07,192.168.1.60,Storage Device,NAS-01,15,19,68,32,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00491,22-06-2026 13:12,192.168.1.60,Storage Device,NAS-01,87,90,84,286,16.5,DB Connection Fail,Critical,Open,Abnormal
+ALT00492,22-06-2026 13:20,192.168.1.60,Storage Device,NAS-01,33,20,51,29,0.2,Low Memory,Low,Resolved,Normal
+ALT00493,22-06-2026 13:21,192.168.1.60,Storage Device,NAS-01,71,87,95,80,16.7,Disk Full,Critical,Open,Abnormal
+ALT00494,22-06-2026 13:25,192.168.1.60,Storage Device,NAS-01,26,38,23,15,0.4,Low CPU,Low,Resolved,Normal
+ALT00495,22-06-2026 13:33,192.168.1.60,Storage Device,NAS-01,33,22,26,15,0,Routine Check,Low,Resolved,Normal
+ALT00496,22-06-2026 13:38,192.168.1.60,Storage Device,NAS-01,11,17,30,32,0.1,Routine Check,Low,Closed,Normal
+ALT00497,22-06-2026 13:45,192.168.1.60,Storage Device,NAS-01,76,73,85,190,9.7,Disk Failure,Critical,Investigating,Abnormal
+ALT00498,22-06-2026 13:51,192.168.1.60,Storage Device,NAS-01,71,99,100,424,12.2,Disk Full,Critical,Resolved,Abnormal
+ALT00499,22-06-2026 13:59,192.168.1.60,Storage Device,NAS-01,13,46,20,34,0.4,Low Memory,Low,Closed,Normal
+ALT00500,22-06-2026 14:06,192.168.1.60,Storage Device,NAS-01,37,26,64,38,0.1,Low CPU,Low,Healthy,Normal
+ALT00501,22-06-2026 10:02,192.168.1.61,Storage Device,NAS-02,86,98,84,294,19.6,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00502,22-06-2026 10:07,192.168.1.61,Storage Device,NAS-02,79,84,68,150,8.8,Backend Unreachable,Critical,Open,Abnormal
+ALT00503,22-06-2026 10:13,192.168.1.61,Storage Device,NAS-02,45,28,32,14,0.3,Low Memory,Low,Resolved,Normal
+ALT00504,22-06-2026 10:19,192.168.1.61,Storage Device,NAS-02,16,47,54,21,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00505,22-06-2026 10:27,192.168.1.61,Storage Device,NAS-02,31,58,67,35,0.1,Link Stable,Low,Resolved,Normal
+ALT00506,22-06-2026 10:28,192.168.1.61,Storage Device,NAS-02,29,24,23,4,0.1,Healthy,Low,Healthy,Normal
+ALT00507,22-06-2026 10:33,192.168.1.61,Storage Device,NAS-02,8,59,70,19,0.1,Traffic Normal,Low,Closed,Normal
+ALT00508,22-06-2026 10:34,192.168.1.61,Storage Device,NAS-02,73,89,95,194,15.1,Replication Lag,High,Resolved,Abnormal
+ALT00509,22-06-2026 10:38,192.168.1.61,Storage Device,NAS-02,23,59,62,4,0.5,Heartbeat OK,Low,Resolved,Normal
+ALT00510,22-06-2026 10:45,192.168.1.61,Storage Device,NAS-02,25,50,23,1,0.4,Link Stable,Low,Healthy,Normal
+ALT00511,22-06-2026 10:53,192.168.1.61,Storage Device,NAS-02,28,52,54,39,0.1,Link Stable,Low,Closed,Normal
+ALT00512,22-06-2026 10:57,192.168.1.61,Storage Device,NAS-02,91,72,71,168,15,High CPU Usage,Medium,Open,Abnormal
+ALT00513,22-06-2026 11:04,192.168.1.61,Storage Device,NAS-02,87,78,68,162,12.1,Memory Leak,High,Open,Abnormal
+ALT00514,22-06-2026 11:05,192.168.1.61,Storage Device,NAS-02,71,74,80,385,2,Link Down,Critical,Open,Abnormal
+ALT00515,22-06-2026 11:13,192.168.1.61,Storage Device,NAS-02,27,19,70,21,0.3,Low Memory,Low,Healthy,Normal
+ALT00516,22-06-2026 11:15,192.168.1.61,Storage Device,NAS-02,31,49,54,26,0,Traffic Normal,Low,Healthy,Normal
+ALT00517,22-06-2026 11:19,192.168.1.61,Storage Device,NAS-02,28,33,33,40,0.3,Routine Check,Low,Closed,Normal
+ALT00518,22-06-2026 11:20,192.168.1.61,Storage Device,NAS-02,84,77,99,398,5.6,Malware Detected,High,Open,Abnormal
+ALT00519,22-06-2026 11:26,192.168.1.61,Storage Device,NAS-02,82,78,94,450,6.4,Packet Loss,High,Open,Abnormal
+ALT00520,22-06-2026 11:34,192.168.1.61,Storage Device,NAS-02,17,35,52,6,0.5,Routine Check,Low,Healthy,Normal
+ALT00521,22-06-2026 11:35,192.168.1.61,Storage Device,NAS-02,45,28,63,28,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00522,22-06-2026 11:42,192.168.1.61,Storage Device,NAS-02,14,16,49,22,0,Healthy,Low,Healthy,Normal
+ALT00523,22-06-2026 11:43,192.168.1.61,Storage Device,NAS-02,87,72,96,500,5.3,Memory Leak,High,Open,Abnormal
+ALT00524,22-06-2026 11:50,192.168.1.61,Storage Device,NAS-02,83,80,61,279,13.8,CPU Spike,Medium,Open,Abnormal
+ALT00525,22-06-2026 11:52,192.168.1.61,Storage Device,NAS-02,7,59,24,23,0.5,Low Memory,Low,Healthy,Normal
+ALT00526,22-06-2026 11:57,192.168.1.61,Storage Device,NAS-02,43,20,38,29,0.2,Routine Check,Low,Closed,Normal
+ALT00527,22-06-2026 11:58,192.168.1.61,Storage Device,NAS-02,19,23,67,26,0.4,Low Memory,Low,Closed,Normal
+ALT00528,22-06-2026 12:03,192.168.1.61,Storage Device,NAS-02,24,58,70,24,0.5,Traffic Normal,Low,Healthy,Normal
+ALT00529,22-06-2026 12:06,192.168.1.61,Storage Device,NAS-02,88,89,85,355,11.4,Port Scan Detect,High,Open,Abnormal
+ALT00530,22-06-2026 12:11,192.168.1.61,Storage Device,NAS-02,76,83,92,152,4.1,Malware Detected,High,Investigating,Abnormal
+ALT00531,22-06-2026 12:16,192.168.1.61,Storage Device,NAS-02,91,95,96,107,17.2,High CPU Usage,Medium,Resolved,Abnormal
+ALT00532,22-06-2026 12:18,192.168.1.61,Storage Device,NAS-02,78,73,72,451,12,Rule Violation,High,Open,Abnormal
+ALT00533,22-06-2026 12:24,192.168.1.61,Storage Device,NAS-02,73,79,99,115,18.1,DB Connection Fail,Critical,Open,Abnormal
+ALT00534,22-06-2026 12:32,192.168.1.61,Storage Device,NAS-02,24,59,57,10,0.3,Low Memory,Low,Resolved,Normal
+ALT00535,22-06-2026 12:38,192.168.1.61,Storage Device,NAS-02,5,35,35,15,0.4,Traffic Normal,Low,Closed,Normal
+ALT00536,22-06-2026 12:45,192.168.1.61,Storage Device,NAS-02,74,91,81,325,9.8,Malware Detected,High,Open,Abnormal
+ALT00537,22-06-2026 12:50,192.168.1.61,Storage Device,NAS-02,16,56,58,6,0.4,Healthy,Low,Healthy,Normal
+ALT00538,22-06-2026 12:54,192.168.1.61,Storage Device,NAS-02,93,72,61,339,13,Rule Violation,High,Resolved,Abnormal
+ALT00539,22-06-2026 12:58,192.168.1.61,Storage Device,NAS-02,21,49,54,31,0.3,Low Memory,Low,Healthy,Normal
+ALT00540,22-06-2026 13:04,192.168.1.61,Storage Device,NAS-02,93,97,78,148,9.8,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00541,22-06-2026 13:11,192.168.1.61,Storage Device,NAS-02,91,77,99,430,4.2,Port Scan Detect,High,Investigating,Abnormal
+ALT00542,22-06-2026 13:19,192.168.1.61,Storage Device,NAS-02,100,88,69,456,14.9,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00543,22-06-2026 13:20,192.168.1.61,Storage Device,NAS-02,77,72,76,269,5.4,DNS Resolution Failure,Critical,Investigating,Abnormal
+ALT00544,22-06-2026 13:26,192.168.1.61,Storage Device,NAS-02,98,71,62,412,7.2,Replication Lag,High,Open,Abnormal
+ALT00545,22-06-2026 13:31,192.168.1.61,Storage Device,NAS-02,16,39,61,25,0.2,Low Memory,Low,Closed,Normal
+ALT00546,22-06-2026 13:33,192.168.1.61,Storage Device,NAS-02,19,48,45,23,0.4,Low CPU,Low,Resolved,Normal
+ALT00547,22-06-2026 13:41,192.168.1.61,Storage Device,NAS-02,5,47,28,29,0.1,Low Memory,Low,Healthy,Normal
+ALT00548,22-06-2026 13:46,192.168.1.61,Storage Device,NAS-02,75,81,98,447,16.5,High CPU Usage,Medium,Investigating,Abnormal
+ALT00549,22-06-2026 13:53,192.168.1.61,Storage Device,NAS-02,12,45,63,31,0.2,Link Stable,Low,Closed,Normal
+ALT00550,22-06-2026 13:56,192.168.1.61,Storage Device,NAS-02,6,30,22,9,0.3,Low CPU,Low,Healthy,Normal
+ALT00551,22-06-2026 10:03,192.168.1.70,DNS Server,DNS-01,41,24,23,11,0.1,Healthy,Low,Healthy,Normal
+ALT00552,22-06-2026 10:10,192.168.1.70,DNS Server,DNS-01,45,16,66,19,0.5,Low Memory,Low,Healthy,Normal
+ALT00553,22-06-2026 10:18,192.168.1.70,DNS Server,DNS-01,35,25,34,27,0.3,Low CPU,Low,Closed,Normal
+ALT00554,22-06-2026 10:21,192.168.1.70,DNS Server,DNS-01,21,25,66,22,0.5,Low Memory,Low,Closed,Normal
+ALT00555,22-06-2026 10:23,192.168.1.70,DNS Server,DNS-01,74,73,61,183,10.9,CPU Spike,Medium,Resolved,Abnormal
+ALT00556,22-06-2026 10:26,192.168.1.70,DNS Server,DNS-01,35,54,58,3,0.4,Traffic Normal,Low,Closed,Normal
+ALT00557,22-06-2026 10:28,192.168.1.70,DNS Server,DNS-01,98,89,94,80,18,Link Down,Critical,Resolved,Abnormal
+ALT00558,22-06-2026 10:35,192.168.1.70,DNS Server,DNS-01,92,86,87,197,18.8,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00559,22-06-2026 10:42,192.168.1.70,DNS Server,DNS-01,73,83,68,210,10.1,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00560,22-06-2026 10:44,192.168.1.70,DNS Server,DNS-01,83,78,72,82,14.5,Agent Down,High,Open,Abnormal
+ALT00561,22-06-2026 10:46,192.168.1.70,DNS Server,DNS-01,18,59,40,27,0.2,Low CPU,Low,Healthy,Normal
+ALT00562,22-06-2026 10:53,192.168.1.70,DNS Server,DNS-01,21,49,47,37,0.2,Routine Check,Low,Resolved,Normal
+ALT00563,22-06-2026 11:00,192.168.1.70,DNS Server,DNS-01,40,50,50,12,0.2,Low CPU,Low,Closed,Normal
+ALT00564,22-06-2026 11:08,192.168.1.70,DNS Server,DNS-01,88,81,85,456,3.6,Latency Spike,Medium,Open,Abnormal
+ALT00565,22-06-2026 11:12,192.168.1.70,DNS Server,DNS-01,15,21,33,33,0.2,Link Stable,Low,Resolved,Normal
+ALT00566,22-06-2026 11:13,192.168.1.70,DNS Server,DNS-01,95,72,69,321,18.6,Port Scan Detect,High,Resolved,Abnormal
+ALT00567,22-06-2026 11:15,192.168.1.70,DNS Server,DNS-01,81,72,98,99,14.8,DB Connection Fail,Critical,Resolved,Abnormal
+ALT00568,22-06-2026 11:20,192.168.1.70,DNS Server,DNS-01,8,26,60,32,0.2,Low Memory,Low,Healthy,Normal
+ALT00569,22-06-2026 11:25,192.168.1.70,DNS Server,DNS-01,86,92,74,394,4.2,RAID Degraded,Critical,Open,Abnormal
+ALT00570,22-06-2026 11:31,192.168.1.70,DNS Server,DNS-01,75,72,77,479,8.6,Port Scan Detect,High,Resolved,Abnormal
+ALT00571,22-06-2026 11:38,192.168.1.70,DNS Server,DNS-01,5,60,24,6,0.3,Low Memory,Low,Closed,Normal
+ALT00572,22-06-2026 11:44,192.168.1.70,DNS Server,DNS-01,77,89,72,312,18.7,Memory Leak,High,Open,Abnormal
+ALT00573,22-06-2026 11:49,192.168.1.70,DNS Server,DNS-01,73,87,64,337,6.6,RAID Degraded,Critical,Open,Abnormal
+ALT00574,22-06-2026 11:54,192.168.1.70,DNS Server,DNS-01,41,31,64,29,0.5,Heartbeat OK,Low,Closed,Normal
+ALT00575,22-06-2026 12:02,192.168.1.70,DNS Server,DNS-01,26,44,63,30,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00576,22-06-2026 12:10,192.168.1.70,DNS Server,DNS-01,82,90,74,426,14.3,Rule Violation,High,Open,Abnormal
+ALT00577,22-06-2026 12:17,192.168.1.70,DNS Server,DNS-01,39,15,64,17,0.1,Low Memory,Low,Healthy,Normal
+ALT00578,22-06-2026 12:24,192.168.1.70,DNS Server,DNS-01,26,19,55,12,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00579,22-06-2026 12:28,192.168.1.70,DNS Server,DNS-01,16,58,32,32,0.4,Routine Check,Low,Healthy,Normal
+ALT00580,22-06-2026 12:32,192.168.1.70,DNS Server,DNS-01,19,27,35,40,0.2,Traffic Normal,Low,Healthy,Normal
+ALT00581,22-06-2026 12:34,192.168.1.70,DNS Server,DNS-01,36,54,20,35,0.5,Link Stable,Low,Resolved,Normal
+ALT00582,22-06-2026 12:40,192.168.1.70,DNS Server,DNS-01,41,32,51,12,0.5,Low CPU,Low,Closed,Normal
+ALT00583,22-06-2026 12:45,192.168.1.70,DNS Server,DNS-01,74,71,93,489,9,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00584,22-06-2026 12:51,192.168.1.70,DNS Server,DNS-01,84,73,93,315,7,High CPU Usage,Medium,Open,Abnormal
+ALT00585,22-06-2026 12:52,192.168.1.70,DNS Server,DNS-01,42,21,40,24,0.3,Low CPU,Low,Resolved,Normal
+ALT00586,22-06-2026 12:55,192.168.1.70,DNS Server,DNS-01,22,45,59,22,0.2,Traffic Normal,Low,Resolved,Normal
+ALT00587,22-06-2026 13:02,192.168.1.70,DNS Server,DNS-01,81,97,85,223,9.6,Malware Detected,High,Investigating,Abnormal
+ALT00588,22-06-2026 13:06,192.168.1.70,DNS Server,DNS-01,22,30,55,28,0.4,Link Stable,Low,Healthy,Normal
+ALT00589,22-06-2026 13:09,192.168.1.70,DNS Server,DNS-01,14,45,20,12,0.2,Link Stable,Low,Healthy,Normal
+ALT00590,22-06-2026 13:15,192.168.1.70,DNS Server,DNS-01,21,50,56,4,0.2,Routine Check,Low,Closed,Normal
+ALT00591,22-06-2026 13:18,192.168.1.70,DNS Server,DNS-01,85,96,100,129,9.5,Memory Leak,High,Open,Abnormal
+ALT00592,22-06-2026 13:23,192.168.1.70,DNS Server,DNS-01,87,99,76,256,1.4,Agent Down,High,Open,Abnormal
+ALT00593,22-06-2026 13:29,192.168.1.70,DNS Server,DNS-01,17,51,56,35,0.1,Low Memory,Low,Resolved,Normal
+ALT00594,22-06-2026 13:35,192.168.1.70,DNS Server,DNS-01,85,94,88,120,8.2,RAID Degraded,Critical,Open,Abnormal
+ALT00595,22-06-2026 13:43,192.168.1.70,DNS Server,DNS-01,15,55,41,27,0.3,Traffic Normal,Low,Closed,Normal
+ALT00596,22-06-2026 13:50,192.168.1.70,DNS Server,DNS-01,10,25,41,15,0.2,Healthy,Low,Closed,Normal
+ALT00597,22-06-2026 13:55,192.168.1.70,DNS Server,DNS-01,30,32,48,24,0.4,Low Memory,Low,Closed,Normal
+ALT00598,22-06-2026 14:03,192.168.1.70,DNS Server,DNS-01,6,23,66,16,0.3,Traffic Normal,Low,Closed,Normal
+ALT00599,22-06-2026 14:05,192.168.1.70,DNS Server,DNS-01,73,73,64,322,11.4,CPU Spike,Medium,Open,Abnormal
+ALT00600,22-06-2026 14:12,192.168.1.70,DNS Server,DNS-01,11,31,59,10,0,Healthy,Low,Resolved,Normal
+ALT00601,22-06-2026 10:05,192.168.1.71,DNS Server,DNS-02,84,90,68,147,11,Latency Spike,Medium,Investigating,Abnormal
+ALT00602,22-06-2026 10:06,192.168.1.71,DNS Server,DNS-02,97,99,80,323,9.9,Malware Detected,High,Open,Abnormal
+ALT00603,22-06-2026 10:14,192.168.1.71,DNS Server,DNS-02,75,88,98,313,13,Agent Down,High,Resolved,Abnormal
+ALT00604,22-06-2026 10:19,192.168.1.71,DNS Server,DNS-02,39,29,25,29,0.2,Low CPU,Low,Resolved,Normal
+ALT00605,22-06-2026 10:24,192.168.1.71,DNS Server,DNS-02,70,86,68,256,6.4,Port Scan Detect,High,Open,Abnormal
+ALT00606,22-06-2026 10:32,192.168.1.71,DNS Server,DNS-02,24,15,69,28,0.4,Low CPU,Low,Closed,Normal
+ALT00607,22-06-2026 10:36,192.168.1.71,DNS Server,DNS-02,28,27,46,36,0.2,Low Memory,Low,Healthy,Normal
+ALT00608,22-06-2026 10:39,192.168.1.71,DNS Server,DNS-02,29,39,34,17,0,Link Stable,Low,Closed,Normal
+ALT00609,22-06-2026 10:43,192.168.1.71,DNS Server,DNS-02,44,59,63,18,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00610,22-06-2026 10:48,192.168.1.71,DNS Server,DNS-02,9,26,28,19,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00611,22-06-2026 10:56,192.168.1.71,DNS Server,DNS-02,76,80,61,157,1.9,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00612,22-06-2026 10:59,192.168.1.71,DNS Server,DNS-02,22,23,65,29,0.4,Routine Check,Low,Healthy,Normal
+ALT00613,22-06-2026 11:01,192.168.1.71,DNS Server,DNS-02,76,80,86,239,15.9,DNS Resolution Failure,Critical,Resolved,Abnormal
+ALT00614,22-06-2026 11:07,192.168.1.71,DNS Server,DNS-02,7,36,25,10,0,Heartbeat OK,Low,Resolved,Normal
+ALT00615,22-06-2026 11:09,192.168.1.71,DNS Server,DNS-02,17,31,44,1,0.1,Traffic Normal,Low,Closed,Normal
+ALT00616,22-06-2026 11:13,192.168.1.71,DNS Server,DNS-02,77,93,62,181,9.8,Replication Lag,High,Open,Abnormal
+ALT00617,22-06-2026 11:17,192.168.1.71,DNS Server,DNS-02,24,35,30,3,0.4,Link Stable,Low,Closed,Normal
+ALT00618,22-06-2026 11:19,192.168.1.71,DNS Server,DNS-02,76,81,63,421,5.1,Latency Spike,Medium,Open,Abnormal
+ALT00619,22-06-2026 11:23,192.168.1.71,DNS Server,DNS-02,5,25,70,18,0.3,Routine Check,Low,Resolved,Normal
+ALT00620,22-06-2026 11:27,192.168.1.71,DNS Server,DNS-02,88,95,90,432,12.3,Unauthorized Login,Critical,Open,Abnormal
+ALT00621,22-06-2026 11:29,192.168.1.71,DNS Server,DNS-02,72,91,99,253,18.7,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00622,22-06-2026 11:30,192.168.1.71,DNS Server,DNS-02,92,87,66,144,10.3,Link Down,Critical,Open,Abnormal
+ALT00623,22-06-2026 11:36,192.168.1.71,DNS Server,DNS-02,17,16,64,25,0.2,Low CPU,Low,Healthy,Normal
+ALT00624,22-06-2026 11:41,192.168.1.71,DNS Server,DNS-02,33,50,38,35,0.3,Low CPU,Low,Healthy,Normal
+ALT00625,22-06-2026 11:44,192.168.1.71,DNS Server,DNS-02,34,32,58,36,0.1,Routine Check,Low,Closed,Normal
+ALT00626,22-06-2026 11:47,192.168.1.71,DNS Server,DNS-02,21,49,43,30,0,Heartbeat OK,Low,Closed,Normal
+ALT00627,22-06-2026 11:54,192.168.1.71,DNS Server,DNS-02,44,38,69,40,0.1,Healthy,Low,Closed,Normal
+ALT00628,22-06-2026 11:56,192.168.1.71,DNS Server,DNS-02,29,27,53,32,0.4,Low Memory,Low,Healthy,Normal
+ALT00629,22-06-2026 12:01,192.168.1.71,DNS Server,DNS-02,73,73,93,417,2.3,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00630,22-06-2026 12:04,192.168.1.71,DNS Server,DNS-02,11,46,32,7,0,Traffic Normal,Low,Closed,Normal
+ALT00631,22-06-2026 12:11,192.168.1.71,DNS Server,DNS-02,44,59,57,17,0,Low Memory,Low,Healthy,Normal
+ALT00632,22-06-2026 12:13,192.168.1.71,DNS Server,DNS-02,90,85,65,319,16.2,Disk Failure,Critical,Open,Abnormal
+ALT00633,22-06-2026 12:19,192.168.1.71,DNS Server,DNS-02,28,60,23,40,0.1,Low CPU,Low,Healthy,Normal
+ALT00634,22-06-2026 12:21,192.168.1.71,DNS Server,DNS-02,18,48,26,7,0.4,Healthy,Low,Closed,Normal
+ALT00635,22-06-2026 12:28,192.168.1.71,DNS Server,DNS-02,91,77,96,400,19,RAID Degraded,Critical,Resolved,Abnormal
+ALT00636,22-06-2026 12:30,192.168.1.71,DNS Server,DNS-02,27,58,49,28,0.4,Low Memory,Low,Healthy,Normal
+ALT00637,22-06-2026 12:33,192.168.1.71,DNS Server,DNS-02,26,57,30,35,0.5,Low Memory,Low,Resolved,Normal
+ALT00638,22-06-2026 12:39,192.168.1.71,DNS Server,DNS-02,25,38,46,28,0.4,Low Memory,Low,Resolved,Normal
+ALT00639,22-06-2026 12:43,192.168.1.71,DNS Server,DNS-02,29,50,67,17,0.2,Traffic Normal,Low,Resolved,Normal
+ALT00640,22-06-2026 12:51,192.168.1.71,DNS Server,DNS-02,7,33,58,2,0.3,Healthy,Low,Resolved,Normal
+ALT00641,22-06-2026 12:52,192.168.1.71,DNS Server,DNS-02,76,97,80,91,15.7,DB Connection Fail,Critical,Open,Abnormal
+ALT00642,22-06-2026 12:55,192.168.1.71,DNS Server,DNS-02,81,74,68,215,8,Replication Lag,High,Investigating,Abnormal
+ALT00643,22-06-2026 12:59,192.168.1.71,DNS Server,DNS-02,72,88,85,371,18.4,Latency Spike,Medium,Open,Abnormal
+ALT00644,22-06-2026 13:05,192.168.1.71,DNS Server,DNS-02,36,59,64,37,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00645,22-06-2026 13:10,192.168.1.71,DNS Server,DNS-02,82,72,63,474,7.4,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00646,22-06-2026 13:17,192.168.1.71,DNS Server,DNS-02,19,56,58,1,0.3,Healthy,Low,Closed,Normal
+ALT00647,22-06-2026 13:24,192.168.1.71,DNS Server,DNS-02,71,80,94,369,3.8,RAID Degraded,Critical,Investigating,Abnormal
+ALT00648,22-06-2026 13:27,192.168.1.71,DNS Server,DNS-02,84,94,98,374,10.6,CPU Spike,Medium,Investigating,Abnormal
+ALT00649,22-06-2026 13:34,192.168.1.71,DNS Server,DNS-02,74,74,81,122,10,CPU Spike,Medium,Open,Abnormal
+ALT00650,22-06-2026 13:41,192.168.1.71,DNS Server,DNS-02,86,83,68,470,3.6,CPU Spike,Medium,Investigating,Abnormal
+ALT00651,22-06-2026 10:08,192.168.1.80,Monitoring Tool,NMS-01,76,87,99,456,11,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00652,22-06-2026 10:10,192.168.1.80,Monitoring Tool,NMS-01,80,91,96,125,3.1,Disk Full,Critical,Resolved,Abnormal
+ALT00653,22-06-2026 10:17,192.168.1.80,Monitoring Tool,NMS-01,80,81,98,415,1.5,Disk Failure,Critical,Open,Abnormal
+ALT00654,22-06-2026 10:20,192.168.1.80,Monitoring Tool,NMS-01,33,54,29,29,0,Low Memory,Low,Healthy,Normal
+ALT00655,22-06-2026 10:24,192.168.1.80,Monitoring Tool,NMS-01,10,22,67,4,0.1,Traffic Normal,Low,Closed,Normal
+ALT00656,22-06-2026 10:27,192.168.1.80,Monitoring Tool,NMS-01,23,15,41,8,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00657,22-06-2026 10:28,192.168.1.80,Monitoring Tool,NMS-01,76,76,94,347,15.3,Agent Down,High,Resolved,Abnormal
+ALT00658,22-06-2026 10:31,192.168.1.80,Monitoring Tool,NMS-01,6,39,57,34,0,Link Stable,Low,Healthy,Normal
+ALT00659,22-06-2026 10:32,192.168.1.80,Monitoring Tool,NMS-01,71,84,60,114,8.4,Memory Leak,High,Open,Abnormal
+ALT00660,22-06-2026 10:38,192.168.1.80,Monitoring Tool,NMS-01,23,56,44,15,0.5,Healthy,Low,Closed,Normal
+ALT00661,22-06-2026 10:40,192.168.1.80,Monitoring Tool,NMS-01,43,49,25,12,0.1,Low CPU,Low,Resolved,Normal
+ALT00662,22-06-2026 10:41,192.168.1.80,Monitoring Tool,NMS-01,79,80,91,281,15.1,RAID Degraded,Critical,Open,Abnormal
+ALT00663,22-06-2026 10:47,192.168.1.80,Monitoring Tool,NMS-01,45,34,35,33,0.1,Routine Check,Low,Healthy,Normal
+ALT00664,22-06-2026 10:52,192.168.1.80,Monitoring Tool,NMS-01,6,50,37,15,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00665,22-06-2026 10:55,192.168.1.80,Monitoring Tool,NMS-01,86,100,99,400,14,CPU Spike,Medium,Resolved,Abnormal
+ALT00666,22-06-2026 10:59,192.168.1.80,Monitoring Tool,NMS-01,24,53,41,29,0.3,Low CPU,Low,Healthy,Normal
+ALT00667,22-06-2026 11:02,192.168.1.80,Monitoring Tool,NMS-01,17,23,39,34,0.5,Link Stable,Low,Resolved,Normal
+ALT00668,22-06-2026 11:05,192.168.1.80,Monitoring Tool,NMS-01,15,35,24,36,0.3,Low Memory,Low,Closed,Normal
+ALT00669,22-06-2026 11:07,192.168.1.80,Monitoring Tool,NMS-01,93,70,80,291,19.3,Link Down,Critical,Open,Abnormal
+ALT00670,22-06-2026 11:15,192.168.1.80,Monitoring Tool,NMS-01,45,32,29,13,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00671,22-06-2026 11:16,192.168.1.80,Monitoring Tool,NMS-01,44,32,58,37,0.3,Low Memory,Low,Closed,Normal
+ALT00672,22-06-2026 11:20,192.168.1.80,Monitoring Tool,NMS-01,81,72,90,148,10.5,Port Scan Detect,High,Resolved,Abnormal
+ALT00673,22-06-2026 11:26,192.168.1.80,Monitoring Tool,NMS-01,85,85,68,163,4.7,CPU Spike,Medium,Open,Abnormal
+ALT00674,22-06-2026 11:33,192.168.1.80,Monitoring Tool,NMS-01,22,41,34,13,0.4,Healthy,Low,Healthy,Normal
+ALT00675,22-06-2026 11:36,192.168.1.80,Monitoring Tool,NMS-01,44,46,64,21,0.4,Low CPU,Low,Healthy,Normal
+ALT00676,22-06-2026 11:43,192.168.1.80,Monitoring Tool,NMS-01,43,39,66,21,0.2,Healthy,Low,Closed,Normal
+ALT00677,22-06-2026 11:44,192.168.1.80,Monitoring Tool,NMS-01,34,17,35,34,0.3,Low CPU,Low,Closed,Normal
+ALT00678,22-06-2026 11:45,192.168.1.80,Monitoring Tool,NMS-01,45,18,32,19,0.2,Low Memory,Low,Resolved,Normal
+ALT00679,22-06-2026 11:50,192.168.1.80,Monitoring Tool,NMS-01,23,54,23,34,0.5,Low CPU,Low,Resolved,Normal
+ALT00680,22-06-2026 11:58,192.168.1.80,Monitoring Tool,NMS-01,73,75,97,436,11.4,RAID Degraded,Critical,Resolved,Abnormal
+ALT00681,22-06-2026 12:05,192.168.1.80,Monitoring Tool,NMS-01,75,84,97,444,18,Port Scan Detect,High,Resolved,Abnormal
+ALT00682,22-06-2026 12:07,192.168.1.80,Monitoring Tool,NMS-01,92,93,67,126,3.2,High CPU Usage,Medium,Resolved,Abnormal
+ALT00683,22-06-2026 12:13,192.168.1.80,Monitoring Tool,NMS-01,93,95,92,393,19,CPU Spike,Medium,Resolved,Abnormal
+ALT00684,22-06-2026 12:20,192.168.1.80,Monitoring Tool,NMS-01,99,80,96,417,17.4,High CPU Usage,Medium,Investigating,Abnormal
+ALT00685,22-06-2026 12:23,192.168.1.80,Monitoring Tool,NMS-01,83,79,79,453,15.6,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00686,22-06-2026 12:28,192.168.1.80,Monitoring Tool,NMS-01,13,27,20,40,0.4,Healthy,Low,Healthy,Normal
+ALT00687,22-06-2026 12:36,192.168.1.80,Monitoring Tool,NMS-01,39,15,58,32,0.1,Low CPU,Low,Closed,Normal
+ALT00688,22-06-2026 12:44,192.168.1.80,Monitoring Tool,NMS-01,10,53,58,1,0.1,Low CPU,Low,Closed,Normal
+ALT00689,22-06-2026 12:49,192.168.1.80,Monitoring Tool,NMS-01,18,18,31,10,0,Low Memory,Low,Resolved,Normal
+ALT00690,22-06-2026 12:50,192.168.1.80,Monitoring Tool,NMS-01,91,88,98,232,7.3,Unauthorized Login,Critical,Open,Abnormal
+ALT00691,22-06-2026 12:51,192.168.1.80,Monitoring Tool,NMS-01,75,91,78,392,13.6,High CPU Usage,Medium,Investigating,Abnormal
+ALT00692,22-06-2026 12:59,192.168.1.80,Monitoring Tool,NMS-01,7,20,69,20,0.2,Routine Check,Low,Resolved,Normal
+ALT00693,22-06-2026 13:01,192.168.1.80,Monitoring Tool,NMS-01,40,19,38,31,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00694,22-06-2026 13:06,192.168.1.80,Monitoring Tool,NMS-01,86,76,73,393,2.1,Disk Full,Critical,Open,Abnormal
+ALT00695,22-06-2026 13:14,192.168.1.80,Monitoring Tool,NMS-01,23,42,58,21,0.1,Low Memory,Low,Closed,Normal
+ALT00696,22-06-2026 13:20,192.168.1.80,Monitoring Tool,NMS-01,41,46,53,32,0.2,Low Memory,Low,Healthy,Normal
+ALT00697,22-06-2026 13:24,192.168.1.80,Monitoring Tool,NMS-01,5,22,21,30,0.3,Traffic Normal,Low,Healthy,Normal
+ALT00698,22-06-2026 13:28,192.168.1.80,Monitoring Tool,NMS-01,31,17,41,23,0.3,Low CPU,Low,Closed,Normal
+ALT00699,22-06-2026 13:32,192.168.1.80,Monitoring Tool,NMS-01,92,79,76,484,2.3,Disk Failure,Critical,Open,Abnormal
+ALT00700,22-06-2026 13:38,192.168.1.80,Monitoring Tool,NMS-01,26,36,45,37,0.3,Healthy,Low,Healthy,Normal
+ALT00701,22-06-2026 10:03,192.168.1.81,Monitoring Tool,NMS-02,99,91,90,322,16.1,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00702,22-06-2026 10:11,192.168.1.81,Monitoring Tool,NMS-02,98,97,94,251,9.8,Replication Lag,High,Resolved,Abnormal
+ALT00703,22-06-2026 10:12,192.168.1.81,Monitoring Tool,NMS-02,41,58,40,36,0.3,Routine Check,Low,Healthy,Normal
+ALT00704,22-06-2026 10:18,192.168.1.81,Monitoring Tool,NMS-02,27,19,29,18,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00705,22-06-2026 10:25,192.168.1.81,Monitoring Tool,NMS-02,15,51,58,25,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00706,22-06-2026 10:30,192.168.1.81,Monitoring Tool,NMS-02,7,32,46,6,0.2,Routine Check,Low,Healthy,Normal
+ALT00707,22-06-2026 10:36,192.168.1.81,Monitoring Tool,NMS-02,18,48,39,12,0.1,Routine Check,Low,Healthy,Normal
+ALT00708,22-06-2026 10:40,192.168.1.81,Monitoring Tool,NMS-02,37,16,50,33,0.1,Low CPU,Low,Resolved,Normal
+ALT00709,22-06-2026 10:48,192.168.1.81,Monitoring Tool,NMS-02,24,35,29,7,0.4,Low Memory,Low,Closed,Normal
+ALT00710,22-06-2026 10:51,192.168.1.81,Monitoring Tool,NMS-02,84,82,93,139,1.1,Unauthorized Login,Critical,Open,Abnormal
+ALT00711,22-06-2026 10:53,192.168.1.81,Monitoring Tool,NMS-02,73,86,79,91,12,Unauthorized Login,Critical,Open,Abnormal
+ALT00712,22-06-2026 10:57,192.168.1.81,Monitoring Tool,NMS-02,79,78,94,243,15.7,Disk Failure,Critical,Open,Abnormal
+ALT00713,22-06-2026 11:02,192.168.1.81,Monitoring Tool,NMS-02,73,70,99,366,10.8,Memory Leak,High,Investigating,Abnormal
+ALT00714,22-06-2026 11:08,192.168.1.81,Monitoring Tool,NMS-02,14,60,38,37,0.1,Routine Check,Low,Healthy,Normal
+ALT00715,22-06-2026 11:13,192.168.1.81,Monitoring Tool,NMS-02,39,43,23,9,0,Routine Check,Low,Closed,Normal
+ALT00716,22-06-2026 11:14,192.168.1.81,Monitoring Tool,NMS-02,72,83,85,171,14.4,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00717,22-06-2026 11:20,192.168.1.81,Monitoring Tool,NMS-02,92,94,94,120,19.5,Disk Failure,Critical,Resolved,Abnormal
+ALT00718,22-06-2026 11:23,192.168.1.81,Monitoring Tool,NMS-02,73,84,79,430,13.2,Replication Lag,High,Resolved,Abnormal
+ALT00719,22-06-2026 11:31,192.168.1.81,Monitoring Tool,NMS-02,74,97,99,212,18.3,DB Connection Fail,Critical,Resolved,Abnormal
+ALT00720,22-06-2026 11:34,192.168.1.81,Monitoring Tool,NMS-02,26,35,49,32,0,Link Stable,Low,Resolved,Normal
+ALT00721,22-06-2026 11:36,192.168.1.81,Monitoring Tool,NMS-02,97,75,78,473,7.6,Replication Lag,High,Investigating,Abnormal
+ALT00722,22-06-2026 11:38,192.168.1.81,Monitoring Tool,NMS-02,11,35,55,5,0.4,Link Stable,Low,Closed,Normal
+ALT00723,22-06-2026 11:46,192.168.1.81,Monitoring Tool,NMS-02,20,54,35,36,0.1,Low CPU,Low,Resolved,Normal
+ALT00724,22-06-2026 11:53,192.168.1.81,Monitoring Tool,NMS-02,96,92,97,300,15.9,Disk Failure,Critical,Resolved,Abnormal
+ALT00725,22-06-2026 11:59,192.168.1.81,Monitoring Tool,NMS-02,16,57,62,5,0.4,Traffic Normal,Low,Closed,Normal
+ALT00726,22-06-2026 12:07,192.168.1.81,Monitoring Tool,NMS-02,80,87,66,500,9.5,Replication Lag,High,Open,Abnormal
+ALT00727,22-06-2026 12:14,192.168.1.81,Monitoring Tool,NMS-02,91,96,98,474,16.6,Packet Loss,High,Open,Abnormal
+ALT00728,22-06-2026 12:22,192.168.1.81,Monitoring Tool,NMS-02,10,28,28,38,0.5,Healthy,Low,Closed,Normal
+ALT00729,22-06-2026 12:23,192.168.1.81,Monitoring Tool,NMS-02,14,43,54,19,0.2,Link Stable,Low,Closed,Normal
+ALT00730,22-06-2026 12:31,192.168.1.81,Monitoring Tool,NMS-02,79,88,79,302,14.6,Backend Unreachable,Critical,Open,Abnormal
+ALT00731,22-06-2026 12:33,192.168.1.81,Monitoring Tool,NMS-02,37,40,28,19,0,Low Memory,Low,Closed,Normal
+ALT00732,22-06-2026 12:34,192.168.1.81,Monitoring Tool,NMS-02,96,81,67,224,17.4,Agent Down,High,Investigating,Abnormal
+ALT00733,22-06-2026 12:41,192.168.1.81,Monitoring Tool,NMS-02,45,35,65,25,0.2,Low CPU,Low,Resolved,Normal
+ALT00734,22-06-2026 12:45,192.168.1.81,Monitoring Tool,NMS-02,13,27,55,25,0.4,Low CPU,Low,Resolved,Normal
+ALT00735,22-06-2026 12:52,192.168.1.81,Monitoring Tool,NMS-02,74,70,64,411,1.3,Link Down,Critical,Resolved,Abnormal
+ALT00736,22-06-2026 12:59,192.168.1.81,Monitoring Tool,NMS-02,10,23,61,27,0.4,Traffic Normal,Low,Closed,Normal
+ALT00737,22-06-2026 13:06,192.168.1.81,Monitoring Tool,NMS-02,37,42,55,29,0.2,Low CPU,Low,Healthy,Normal
+ALT00738,22-06-2026 13:09,192.168.1.81,Monitoring Tool,NMS-02,41,46,66,16,0.4,Healthy,Low,Resolved,Normal
+ALT00739,22-06-2026 13:16,192.168.1.81,Monitoring Tool,NMS-02,28,17,22,37,0.2,Low Memory,Low,Resolved,Normal
+ALT00740,22-06-2026 13:18,192.168.1.81,Monitoring Tool,NMS-02,10,24,66,34,0.5,Link Stable,Low,Resolved,Normal
+ALT00741,22-06-2026 13:26,192.168.1.81,Monitoring Tool,NMS-02,44,20,35,31,0.3,Low Memory,Low,Closed,Normal
+ALT00742,22-06-2026 13:28,192.168.1.81,Monitoring Tool,NMS-02,42,34,59,4,0.5,Low Memory,Low,Closed,Normal
+ALT00743,22-06-2026 13:29,192.168.1.81,Monitoring Tool,NMS-02,35,51,66,22,0.2,Low Memory,Low,Resolved,Normal
+ALT00744,22-06-2026 13:34,192.168.1.81,Monitoring Tool,NMS-02,93,95,96,213,2.2,Latency Spike,Medium,Resolved,Abnormal
+ALT00745,22-06-2026 13:37,192.168.1.81,Monitoring Tool,NMS-02,23,54,21,19,0.2,Link Stable,Low,Healthy,Normal
+ALT00746,22-06-2026 13:39,192.168.1.81,Monitoring Tool,NMS-02,21,23,59,18,0.1,Routine Check,Low,Resolved,Normal
+ALT00747,22-06-2026 13:40,192.168.1.81,Monitoring Tool,NMS-02,16,52,67,10,0.3,Low Memory,Low,Resolved,Normal
+ALT00748,22-06-2026 13:43,192.168.1.81,Monitoring Tool,NMS-02,85,75,93,96,7.5,DB Connection Fail,Critical,Open,Abnormal
+ALT00749,22-06-2026 13:46,192.168.1.81,Monitoring Tool,NMS-02,14,46,68,27,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00750,22-06-2026 13:54,192.168.1.81,Monitoring Tool,NMS-02,18,51,66,23,0,Traffic Normal,Low,Resolved,Normal
+ALT00751,22-06-2026 10:02,192.168.1.90,Database,POSTGRES-01,82,85,79,323,15.2,Replication Lag,High,Investigating,Abnormal
+ALT00752,22-06-2026 10:09,192.168.1.90,Database,POSTGRES-01,35,31,29,34,0.4,Low CPU,Low,Healthy,Normal
+ALT00753,22-06-2026 10:14,192.168.1.90,Database,POSTGRES-01,29,58,40,34,0.3,Low CPU,Low,Healthy,Normal
+ALT00754,22-06-2026 10:16,192.168.1.90,Database,POSTGRES-01,27,42,59,18,0.2,Link Stable,Low,Resolved,Normal
+ALT00755,22-06-2026 10:18,192.168.1.90,Database,POSTGRES-01,82,84,75,455,13.8,Connection Pool Exhaust,Critical,Investigating,Abnormal
+ALT00756,22-06-2026 10:24,192.168.1.90,Database,POSTGRES-01,25,50,20,1,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00757,22-06-2026 10:31,192.168.1.90,Database,POSTGRES-01,91,84,82,192,14.8,Packet Loss,High,Open,Abnormal
+ALT00758,22-06-2026 10:35,192.168.1.90,Database,POSTGRES-01,71,100,98,416,18,Rule Violation,High,Investigating,Abnormal
+ALT00759,22-06-2026 10:37,192.168.1.90,Database,POSTGRES-01,10,53,28,25,0.3,Healthy,Low,Closed,Normal
+ALT00760,22-06-2026 10:40,192.168.1.90,Database,POSTGRES-01,16,31,38,30,0.3,Link Stable,Low,Healthy,Normal
+ALT00761,22-06-2026 10:48,192.168.1.90,Database,POSTGRES-01,32,59,62,21,0.1,Routine Check,Low,Healthy,Normal
+ALT00762,22-06-2026 10:53,192.168.1.90,Database,POSTGRES-01,29,36,23,17,0.5,Low CPU,Low,Resolved,Normal
+ALT00763,22-06-2026 10:56,192.168.1.90,Database,POSTGRES-01,17,54,45,12,0.3,Low CPU,Low,Healthy,Normal
+ALT00764,22-06-2026 10:59,192.168.1.90,Database,POSTGRES-01,18,54,61,7,0.5,Low CPU,Low,Closed,Normal
+ALT00765,22-06-2026 11:04,192.168.1.90,Database,POSTGRES-01,72,88,76,477,9.5,Rule Violation,High,Resolved,Abnormal
+ALT00766,22-06-2026 11:07,192.168.1.90,Database,POSTGRES-01,7,57,44,18,0.1,Healthy,Low,Resolved,Normal
+ALT00767,22-06-2026 11:14,192.168.1.90,Database,POSTGRES-01,36,45,47,26,0.4,Low Memory,Low,Healthy,Normal
+ALT00768,22-06-2026 11:18,192.168.1.90,Database,POSTGRES-01,73,88,94,263,7.3,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00769,22-06-2026 11:25,192.168.1.90,Database,POSTGRES-01,81,87,81,121,17,Rule Violation,High,Open,Abnormal
+ALT00770,22-06-2026 11:29,192.168.1.90,Database,POSTGRES-01,100,82,72,233,14.2,Unauthorized Login,Critical,Open,Abnormal
+ALT00771,22-06-2026 11:35,192.168.1.90,Database,POSTGRES-01,33,27,28,3,0.1,Link Stable,Low,Closed,Normal
+ALT00772,22-06-2026 11:39,192.168.1.90,Database,POSTGRES-01,39,56,39,32,0.3,Healthy,Low,Resolved,Normal
+ALT00773,22-06-2026 11:40,192.168.1.90,Database,POSTGRES-01,80,95,62,287,3.2,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00774,22-06-2026 11:43,192.168.1.90,Database,POSTGRES-01,9,17,67,10,0.2,Traffic Normal,Low,Healthy,Normal
+ALT00775,22-06-2026 11:51,192.168.1.90,Database,POSTGRES-01,7,30,64,9,0,Low Memory,Low,Closed,Normal
+ALT00776,22-06-2026 11:52,192.168.1.90,Database,POSTGRES-01,11,44,59,11,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00777,22-06-2026 11:54,192.168.1.90,Database,POSTGRES-01,72,95,72,298,7.4,DB Connection Fail,Critical,Resolved,Abnormal
+ALT00778,22-06-2026 12:00,192.168.1.90,Database,POSTGRES-01,87,74,80,486,5.1,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00779,22-06-2026 12:03,192.168.1.90,Database,POSTGRES-01,78,74,86,166,14.2,Packet Loss,High,Investigating,Abnormal
+ALT00780,22-06-2026 12:11,192.168.1.90,Database,POSTGRES-01,71,74,66,485,17.1,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00781,22-06-2026 12:14,192.168.1.90,Database,POSTGRES-01,72,70,60,171,18.6,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00782,22-06-2026 12:21,192.168.1.90,Database,POSTGRES-01,35,59,28,14,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00783,22-06-2026 12:29,192.168.1.90,Database,POSTGRES-01,44,59,22,39,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00784,22-06-2026 12:31,192.168.1.90,Database,POSTGRES-01,24,37,46,1,0.3,Heartbeat OK,Low,Healthy,Normal
+ALT00785,22-06-2026 12:33,192.168.1.90,Database,POSTGRES-01,44,38,68,35,0.3,Healthy,Low,Resolved,Normal
+ALT00786,22-06-2026 12:37,192.168.1.90,Database,POSTGRES-01,73,95,69,430,17,Disk Failure,Critical,Resolved,Abnormal
+ALT00787,22-06-2026 12:45,192.168.1.90,Database,POSTGRES-01,71,90,83,225,5,Unauthorized Login,Critical,Open,Abnormal
+ALT00788,22-06-2026 12:51,192.168.1.90,Database,POSTGRES-01,34,17,26,4,0.5,Heartbeat OK,Low,Healthy,Normal
+ALT00789,22-06-2026 12:54,192.168.1.90,Database,POSTGRES-01,37,22,24,16,0.4,Low CPU,Low,Closed,Normal
+ALT00790,22-06-2026 13:00,192.168.1.90,Database,POSTGRES-01,25,29,69,8,0.2,Link Stable,Low,Healthy,Normal
+ALT00791,22-06-2026 13:04,192.168.1.90,Database,POSTGRES-01,17,39,34,5,0.2,Heartbeat OK,Low,Resolved,Normal
+ALT00792,22-06-2026 13:05,192.168.1.90,Database,POSTGRES-01,18,54,49,12,0.2,Traffic Normal,Low,Healthy,Normal
+ALT00793,22-06-2026 13:13,192.168.1.90,Database,POSTGRES-01,27,32,32,22,0.1,Link Stable,Low,Closed,Normal
+ALT00794,22-06-2026 13:14,192.168.1.90,Database,POSTGRES-01,97,84,89,294,4.3,Packet Loss,High,Open,Abnormal
+ALT00795,22-06-2026 13:18,192.168.1.90,Database,POSTGRES-01,15,55,59,11,0.3,Low Memory,Low,Closed,Normal
+ALT00796,22-06-2026 13:22,192.168.1.90,Database,POSTGRES-01,85,97,73,382,10,RAID Degraded,Critical,Resolved,Abnormal
+ALT00797,22-06-2026 13:27,192.168.1.90,Database,POSTGRES-01,93,97,75,206,7.2,Disk Full,Critical,Investigating,Abnormal
+ALT00798,22-06-2026 13:30,192.168.1.90,Database,POSTGRES-01,31,17,22,31,0.4,Healthy,Low,Closed,Normal
+ALT00799,22-06-2026 13:31,192.168.1.90,Database,POSTGRES-01,35,59,26,29,0.2,Low CPU,Low,Healthy,Normal
+ALT00800,22-06-2026 13:32,192.168.1.90,Database,POSTGRES-01,18,23,42,19,0.1,Low CPU,Low,Healthy,Normal
+ALT00801,22-06-2026 10:01,192.168.1.91,Database,MONGO-01,15,60,49,37,0.4,Routine Check,Low,Healthy,Normal
+ALT00802,22-06-2026 10:09,192.168.1.91,Database,MONGO-01,30,26,70,24,0.3,Traffic Normal,Low,Closed,Normal
+ALT00803,22-06-2026 10:10,192.168.1.91,Database,MONGO-01,29,59,41,34,0,Healthy,Low,Resolved,Normal
+ALT00804,22-06-2026 10:15,192.168.1.91,Database,MONGO-01,39,51,70,14,0.4,Low Memory,Low,Healthy,Normal
+ALT00805,22-06-2026 10:21,192.168.1.91,Database,MONGO-01,37,58,43,4,0.1,Healthy,Low,Resolved,Normal
+ALT00806,22-06-2026 10:29,192.168.1.91,Database,MONGO-01,28,26,61,36,0.4,Routine Check,Low,Closed,Normal
+ALT00807,22-06-2026 10:33,192.168.1.91,Database,MONGO-01,77,87,67,412,10.1,Backend Unreachable,Critical,Investigating,Abnormal
+ALT00808,22-06-2026 10:37,192.168.1.91,Database,MONGO-01,86,91,87,221,2,Memory Leak,High,Open,Abnormal
+ALT00809,22-06-2026 10:43,192.168.1.91,Database,MONGO-01,38,22,50,35,0.3,Low Memory,Low,Closed,Normal
+ALT00810,22-06-2026 10:48,192.168.1.91,Database,MONGO-01,9,27,49,6,0,Routine Check,Low,Healthy,Normal
+ALT00811,22-06-2026 10:53,192.168.1.91,Database,MONGO-01,11,25,37,8,0.3,Healthy,Low,Resolved,Normal
+ALT00812,22-06-2026 10:56,192.168.1.91,Database,MONGO-01,45,16,38,27,0.5,Low Memory,Low,Closed,Normal
+ALT00813,22-06-2026 10:59,192.168.1.91,Database,MONGO-01,33,56,21,19,0.1,Low CPU,Low,Healthy,Normal
+ALT00814,22-06-2026 11:03,192.168.1.91,Database,MONGO-01,26,41,57,22,0.3,Low Memory,Low,Resolved,Normal
+ALT00815,22-06-2026 11:11,192.168.1.91,Database,MONGO-01,38,50,48,30,0.2,Link Stable,Low,Healthy,Normal
+ALT00816,22-06-2026 11:16,192.168.1.91,Database,MONGO-01,77,85,83,227,15.6,Memory Leak,High,Open,Abnormal
+ALT00817,22-06-2026 11:19,192.168.1.91,Database,MONGO-01,100,75,99,162,14.5,Replication Lag,High,Open,Abnormal
+ALT00818,22-06-2026 11:22,192.168.1.91,Database,MONGO-01,14,25,35,8,0,Heartbeat OK,Low,Resolved,Normal
+ALT00819,22-06-2026 11:25,192.168.1.91,Database,MONGO-01,16,28,55,3,0.3,Routine Check,Low,Resolved,Normal
+ALT00820,22-06-2026 11:28,192.168.1.91,Database,MONGO-01,75,87,79,142,18.5,Agent Down,High,Resolved,Abnormal
+ALT00821,22-06-2026 11:36,192.168.1.91,Database,MONGO-01,25,24,20,35,0.5,Low CPU,Low,Resolved,Normal
+ALT00822,22-06-2026 11:41,192.168.1.91,Database,MONGO-01,41,57,29,37,0.4,Routine Check,Low,Resolved,Normal
+ALT00823,22-06-2026 11:47,192.168.1.91,Database,MONGO-01,35,17,28,36,0.1,Link Stable,Low,Healthy,Normal
+ALT00824,22-06-2026 11:54,192.168.1.91,Database,MONGO-01,33,37,25,21,0,Traffic Normal,Low,Closed,Normal
+ALT00825,22-06-2026 11:58,192.168.1.91,Database,MONGO-01,22,27,21,6,0.3,Traffic Normal,Low,Resolved,Normal
+ALT00826,22-06-2026 12:00,192.168.1.91,Database,MONGO-01,17,46,40,39,0.3,Low CPU,Low,Healthy,Normal
+ALT00827,22-06-2026 12:06,192.168.1.91,Database,MONGO-01,81,82,83,86,6.4,Disk Full,Critical,Open,Abnormal
+ALT00828,22-06-2026 12:11,192.168.1.91,Database,MONGO-01,40,20,33,29,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00829,22-06-2026 12:19,192.168.1.91,Database,MONGO-01,93,98,86,151,16.9,Disk Full,Critical,Open,Abnormal
+ALT00830,22-06-2026 12:22,192.168.1.91,Database,MONGO-01,97,86,81,113,18.7,DNS Resolution Failure,Critical,Resolved,Abnormal
+ALT00831,22-06-2026 12:24,192.168.1.91,Database,MONGO-01,83,75,95,316,14.5,Memory Leak,High,Investigating,Abnormal
+ALT00832,22-06-2026 12:28,192.168.1.91,Database,MONGO-01,79,87,91,101,16.6,CPU Spike,Medium,Open,Abnormal
+ALT00833,22-06-2026 12:33,192.168.1.91,Database,MONGO-01,34,29,21,1,0.1,Link Stable,Low,Resolved,Normal
+ALT00834,22-06-2026 12:41,192.168.1.91,Database,MONGO-01,83,75,91,432,13.3,Latency Spike,Medium,Open,Abnormal
+ALT00835,22-06-2026 12:43,192.168.1.91,Database,MONGO-01,9,53,67,24,0.3,Low CPU,Low,Closed,Normal
+ALT00836,22-06-2026 12:50,192.168.1.91,Database,MONGO-01,35,59,27,24,0.3,Link Stable,Low,Closed,Normal
+ALT00837,22-06-2026 12:51,192.168.1.91,Database,MONGO-01,42,18,29,21,0.2,Traffic Normal,Low,Closed,Normal
+ALT00838,22-06-2026 12:54,192.168.1.91,Database,MONGO-01,78,81,86,405,18.3,Unauthorized Login,Critical,Open,Abnormal
+ALT00839,22-06-2026 12:55,192.168.1.91,Database,MONGO-01,90,99,64,343,4.7,RAID Degraded,Critical,Investigating,Abnormal
+ALT00840,22-06-2026 12:57,192.168.1.91,Database,MONGO-01,39,35,40,20,0.1,Traffic Normal,Low,Closed,Normal
+ALT00841,22-06-2026 13:03,192.168.1.91,Database,MONGO-01,81,96,69,86,3.6,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00842,22-06-2026 13:09,192.168.1.91,Database,MONGO-01,26,25,26,14,0.1,Low CPU,Low,Healthy,Normal
+ALT00843,22-06-2026 13:13,192.168.1.91,Database,MONGO-01,44,59,53,35,0.4,Low Memory,Low,Closed,Normal
+ALT00844,22-06-2026 13:15,192.168.1.91,Database,MONGO-01,12,23,21,31,0.2,Healthy,Low,Closed,Normal
+ALT00845,22-06-2026 13:21,192.168.1.91,Database,MONGO-01,98,89,93,470,19.4,Replication Lag,High,Investigating,Abnormal
+ALT00846,22-06-2026 13:26,192.168.1.91,Database,MONGO-01,77,74,69,432,5.3,Packet Loss,High,Investigating,Abnormal
+ALT00847,22-06-2026 13:30,192.168.1.91,Database,MONGO-01,83,92,67,119,1.4,Rule Violation,High,Resolved,Abnormal
+ALT00848,22-06-2026 13:37,192.168.1.91,Database,MONGO-01,71,95,92,383,2.1,Packet Loss,High,Open,Abnormal
+ALT00849,22-06-2026 13:42,192.168.1.91,Database,MONGO-01,91,70,66,480,3.4,Latency Spike,Medium,Investigating,Abnormal
+ALT00850,22-06-2026 13:46,192.168.1.91,Database,MONGO-01,70,72,69,462,18.9,Malware Detected,High,Open,Abnormal
+ALT00851,22-06-2026 10:06,192.168.1.15,Firewall,FW-EDGE-02,94,93,99,203,10.6,RAID Degraded,Critical,Open,Abnormal
+ALT00852,22-06-2026 10:08,192.168.1.15,Firewall,FW-EDGE-02,5,48,33,13,0.5,Heartbeat OK,Low,Healthy,Normal
+ALT00853,22-06-2026 10:09,192.168.1.15,Firewall,FW-EDGE-02,18,47,65,31,0.2,Healthy,Low,Closed,Normal
+ALT00854,22-06-2026 10:12,192.168.1.15,Firewall,FW-EDGE-02,16,37,44,28,0.1,Healthy,Low,Healthy,Normal
+ALT00855,22-06-2026 10:19,192.168.1.15,Firewall,FW-EDGE-02,73,84,67,346,3.6,Backend Unreachable,Critical,Open,Abnormal
+ALT00856,22-06-2026 10:24,192.168.1.15,Firewall,FW-EDGE-02,10,35,51,8,0.2,Healthy,Low,Resolved,Normal
+ALT00857,22-06-2026 10:29,192.168.1.15,Firewall,FW-EDGE-02,33,29,55,27,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00858,22-06-2026 10:33,192.168.1.15,Firewall,FW-EDGE-02,35,58,43,12,0,Heartbeat OK,Low,Closed,Normal
+ALT00859,22-06-2026 10:41,192.168.1.15,Firewall,FW-EDGE-02,33,48,62,6,0.1,Low CPU,Low,Resolved,Normal
+ALT00860,22-06-2026 10:48,192.168.1.15,Firewall,FW-EDGE-02,15,19,43,13,0.2,Healthy,Low,Closed,Normal
+ALT00861,22-06-2026 10:55,192.168.1.15,Firewall,FW-EDGE-02,93,85,77,471,14.6,Disk Full,Critical,Open,Abnormal
+ALT00862,22-06-2026 11:02,192.168.1.15,Firewall,FW-EDGE-02,85,86,77,155,15.6,CPU Spike,Medium,Open,Abnormal
+ALT00863,22-06-2026 11:04,192.168.1.15,Firewall,FW-EDGE-02,77,90,68,95,2.9,DNS Resolution Failure,Critical,Open,Abnormal
+ALT00864,22-06-2026 11:06,192.168.1.15,Firewall,FW-EDGE-02,16,39,58,21,0.1,Healthy,Low,Closed,Normal
+ALT00865,22-06-2026 11:08,192.168.1.15,Firewall,FW-EDGE-02,38,46,70,30,0.1,Link Stable,Low,Closed,Normal
+ALT00866,22-06-2026 11:16,192.168.1.15,Firewall,FW-EDGE-02,39,36,54,35,0,Routine Check,Low,Healthy,Normal
+ALT00867,22-06-2026 11:23,192.168.1.15,Firewall,FW-EDGE-02,29,43,40,25,0.2,Healthy,Low,Healthy,Normal
+ALT00868,22-06-2026 11:24,192.168.1.15,Firewall,FW-EDGE-02,98,92,70,331,9.2,Latency Spike,Medium,Open,Abnormal
+ALT00869,22-06-2026 11:31,192.168.1.15,Firewall,FW-EDGE-02,41,58,51,36,0.3,Healthy,Low,Closed,Normal
+ALT00870,22-06-2026 11:39,192.168.1.15,Firewall,FW-EDGE-02,15,47,23,26,0.1,Heartbeat OK,Low,Closed,Normal
+ALT00871,22-06-2026 11:46,192.168.1.15,Firewall,FW-EDGE-02,23,35,23,2,0.3,Routine Check,Low,Healthy,Normal
+ALT00872,22-06-2026 11:52,192.168.1.15,Firewall,FW-EDGE-02,70,94,100,254,8.2,Connection Pool Exhaust,Critical,Resolved,Abnormal
+ALT00873,22-06-2026 11:58,192.168.1.15,Firewall,FW-EDGE-02,27,18,62,16,0.1,Low CPU,Low,Closed,Normal
+ALT00874,22-06-2026 12:03,192.168.1.15,Firewall,FW-EDGE-02,9,34,27,22,0.1,Link Stable,Low,Closed,Normal
+ALT00875,22-06-2026 12:09,192.168.1.15,Firewall,FW-EDGE-02,88,86,86,216,1.4,Disk Full,Critical,Resolved,Abnormal
+ALT00876,22-06-2026 12:10,192.168.1.15,Firewall,FW-EDGE-02,41,39,40,37,0,Low CPU,Low,Resolved,Normal
+ALT00877,22-06-2026 12:12,192.168.1.15,Firewall,FW-EDGE-02,26,46,52,22,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00878,22-06-2026 12:18,192.168.1.15,Firewall,FW-EDGE-02,36,55,70,5,0.4,Traffic Normal,Low,Closed,Normal
+ALT00879,22-06-2026 12:22,192.168.1.15,Firewall,FW-EDGE-02,79,88,85,491,5.3,Unauthorized Login,Critical,Open,Abnormal
+ALT00880,22-06-2026 12:24,192.168.1.15,Firewall,FW-EDGE-02,9,51,53,31,0.2,Routine Check,Low,Resolved,Normal
+ALT00881,22-06-2026 12:26,192.168.1.15,Firewall,FW-EDGE-02,37,34,47,35,0.2,Routine Check,Low,Resolved,Normal
+ALT00882,22-06-2026 12:33,192.168.1.15,Firewall,FW-EDGE-02,84,91,95,172,17.7,RAID Degraded,Critical,Investigating,Abnormal
+ALT00883,22-06-2026 12:41,192.168.1.15,Firewall,FW-EDGE-02,78,99,100,352,16.4,Replication Lag,High,Resolved,Abnormal
+ALT00884,22-06-2026 12:42,192.168.1.15,Firewall,FW-EDGE-02,34,24,35,10,0.4,Routine Check,Low,Resolved,Normal
+ALT00885,22-06-2026 12:49,192.168.1.15,Firewall,FW-EDGE-02,9,55,33,27,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00886,22-06-2026 12:52,192.168.1.15,Firewall,FW-EDGE-02,82,77,67,156,4.6,DB Connection Fail,Critical,Investigating,Abnormal
+ALT00887,22-06-2026 12:57,192.168.1.15,Firewall,FW-EDGE-02,32,42,61,3,0.1,Low Memory,Low,Resolved,Normal
+ALT00888,22-06-2026 13:00,192.168.1.15,Firewall,FW-EDGE-02,91,87,71,409,17.2,Memory Leak,High,Resolved,Abnormal
+ALT00889,22-06-2026 13:01,192.168.1.15,Firewall,FW-EDGE-02,80,89,79,112,18.1,Rule Violation,High,Resolved,Abnormal
+ALT00890,22-06-2026 13:07,192.168.1.15,Firewall,FW-EDGE-02,30,23,35,8,0.3,Healthy,Low,Closed,Normal
+ALT00891,22-06-2026 13:09,192.168.1.15,Firewall,FW-EDGE-02,42,48,36,32,0.4,Heartbeat OK,Low,Healthy,Normal
+ALT00892,22-06-2026 13:11,192.168.1.15,Firewall,FW-EDGE-02,26,52,67,25,0.4,Routine Check,Low,Closed,Normal
+ALT00893,22-06-2026 13:15,192.168.1.15,Firewall,FW-EDGE-02,14,21,31,14,0.5,Traffic Normal,Low,Resolved,Normal
+ALT00894,22-06-2026 13:22,192.168.1.15,Firewall,FW-EDGE-02,71,85,94,271,14.3,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00895,22-06-2026 13:28,192.168.1.15,Firewall,FW-EDGE-02,20,32,70,10,0.2,Low CPU,Low,Closed,Normal
+ALT00896,22-06-2026 13:34,192.168.1.15,Firewall,FW-EDGE-02,43,17,67,4,0.3,Healthy,Low,Closed,Normal
+ALT00897,22-06-2026 13:38,192.168.1.15,Firewall,FW-EDGE-02,79,90,83,495,14,CPU Spike,Medium,Investigating,Abnormal
+ALT00898,22-06-2026 13:46,192.168.1.15,Firewall,FW-EDGE-02,99,99,76,234,2.7,CPU Spike,Medium,Investigating,Abnormal
+ALT00899,22-06-2026 13:51,192.168.1.15,Firewall,FW-EDGE-02,99,84,100,242,17.7,High CPU Usage,Medium,Resolved,Abnormal
+ALT00900,22-06-2026 13:52,192.168.1.15,Firewall,FW-EDGE-02,96,94,91,321,15,Rule Violation,High,Open,Abnormal
+ALT00901,22-06-2026 10:07,192.168.1.16,Firewall,FW-EDGE-03,11,25,64,17,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00902,22-06-2026 10:14,192.168.1.16,Firewall,FW-EDGE-03,40,35,49,2,0.4,Heartbeat OK,Low,Closed,Normal
+ALT00903,22-06-2026 10:17,192.168.1.16,Firewall,FW-EDGE-03,13,15,45,13,0.3,Heartbeat OK,Low,Resolved,Normal
+ALT00904,22-06-2026 10:19,192.168.1.16,Firewall,FW-EDGE-03,86,92,68,384,14,DB Connection Fail,Critical,Open,Abnormal
+ALT00905,22-06-2026 10:27,192.168.1.16,Firewall,FW-EDGE-03,13,31,31,38,0.4,Link Stable,Low,Resolved,Normal
+ALT00906,22-06-2026 10:31,192.168.1.16,Firewall,FW-EDGE-03,75,82,84,372,5.3,Malware Detected,High,Open,Abnormal
+ALT00907,22-06-2026 10:35,192.168.1.16,Firewall,FW-EDGE-03,17,31,64,11,0,Low CPU,Low,Closed,Normal
+ALT00908,22-06-2026 10:42,192.168.1.16,Firewall,FW-EDGE-03,10,38,30,37,0.1,Traffic Normal,Low,Closed,Normal
+ALT00909,22-06-2026 10:49,192.168.1.16,Firewall,FW-EDGE-03,36,22,34,14,0.1,Low CPU,Low,Resolved,Normal
+ALT00910,22-06-2026 10:54,192.168.1.16,Firewall,FW-EDGE-03,13,42,33,39,0.1,Low CPU,Low,Resolved,Normal
+ALT00911,22-06-2026 10:58,192.168.1.16,Firewall,FW-EDGE-03,14,16,38,17,0.1,Low CPU,Low,Resolved,Normal
+ALT00912,22-06-2026 11:02,192.168.1.16,Firewall,FW-EDGE-03,72,70,90,148,17.6,Replication Lag,High,Resolved,Abnormal
+ALT00913,22-06-2026 11:06,192.168.1.16,Firewall,FW-EDGE-03,32,53,36,5,0,Link Stable,Low,Healthy,Normal
+ALT00914,22-06-2026 11:07,192.168.1.16,Firewall,FW-EDGE-03,85,99,82,390,18.8,DB Connection Fail,Critical,Open,Abnormal
+ALT00915,22-06-2026 11:08,192.168.1.16,Firewall,FW-EDGE-03,79,82,83,147,19.4,CPU Spike,Medium,Open,Abnormal
+ALT00916,22-06-2026 11:11,192.168.1.16,Firewall,FW-EDGE-03,85,99,81,319,3.5,RAID Degraded,Critical,Open,Abnormal
+ALT00917,22-06-2026 11:18,192.168.1.16,Firewall,FW-EDGE-03,80,71,68,335,17.6,Packet Loss,High,Open,Abnormal
+ALT00918,22-06-2026 11:24,192.168.1.16,Firewall,FW-EDGE-03,21,54,68,17,0.3,Routine Check,Low,Resolved,Normal
+ALT00919,22-06-2026 11:27,192.168.1.16,Firewall,FW-EDGE-03,94,100,69,364,17.2,DNS Resolution Failure,Critical,Resolved,Abnormal
+ALT00920,22-06-2026 11:28,192.168.1.16,Firewall,FW-EDGE-03,77,75,62,320,5.9,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00921,22-06-2026 11:35,192.168.1.16,Firewall,FW-EDGE-03,71,84,82,443,11.7,DNS Resolution Failure,Critical,Resolved,Abnormal
+ALT00922,22-06-2026 11:43,192.168.1.16,Firewall,FW-EDGE-03,73,81,65,184,17.5,Link Down,Critical,Investigating,Abnormal
+ALT00923,22-06-2026 11:46,192.168.1.16,Firewall,FW-EDGE-03,22,51,62,38,0.1,Heartbeat OK,Low,Healthy,Normal
+ALT00924,22-06-2026 11:49,192.168.1.16,Firewall,FW-EDGE-03,20,46,63,7,0.4,Healthy,Low,Healthy,Normal
+ALT00925,22-06-2026 11:54,192.168.1.16,Firewall,FW-EDGE-03,12,40,43,38,0.5,Link Stable,Low,Healthy,Normal
+ALT00926,22-06-2026 12:00,192.168.1.16,Firewall,FW-EDGE-03,84,96,90,312,12.9,Rule Violation,High,Open,Abnormal
+ALT00927,22-06-2026 12:01,192.168.1.16,Firewall,FW-EDGE-03,90,89,88,246,19,Unauthorized Login,Critical,Investigating,Abnormal
+ALT00928,22-06-2026 12:05,192.168.1.16,Firewall,FW-EDGE-03,23,35,23,5,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00929,22-06-2026 12:12,192.168.1.16,Firewall,FW-EDGE-03,75,77,85,125,1.4,Memory Leak,High,Investigating,Abnormal
+ALT00930,22-06-2026 12:15,192.168.1.16,Firewall,FW-EDGE-03,79,90,69,141,6.7,CPU Spike,Medium,Resolved,Abnormal
+ALT00931,22-06-2026 12:20,192.168.1.16,Firewall,FW-EDGE-03,13,37,62,7,0.4,Low Memory,Low,Closed,Normal
+ALT00932,22-06-2026 12:24,192.168.1.16,Firewall,FW-EDGE-03,35,32,56,39,0.2,Low CPU,Low,Resolved,Normal
+ALT00933,22-06-2026 12:30,192.168.1.16,Firewall,FW-EDGE-03,45,42,25,3,0.3,Low CPU,Low,Resolved,Normal
+ALT00934,22-06-2026 12:34,192.168.1.16,Firewall,FW-EDGE-03,14,46,53,34,0,Link Stable,Low,Resolved,Normal
+ALT00935,22-06-2026 12:41,192.168.1.16,Firewall,FW-EDGE-03,79,74,68,430,18.2,DNS Resolution Failure,Critical,Investigating,Abnormal
+ALT00936,22-06-2026 12:48,192.168.1.16,Firewall,FW-EDGE-03,87,72,62,342,3,Unauthorized Login,Critical,Resolved,Abnormal
+ALT00937,22-06-2026 12:55,192.168.1.16,Firewall,FW-EDGE-03,96,78,82,210,12.1,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00938,22-06-2026 12:57,192.168.1.16,Firewall,FW-EDGE-03,16,26,45,3,0,Low CPU,Low,Closed,Normal
+ALT00939,22-06-2026 13:02,192.168.1.16,Firewall,FW-EDGE-03,94,91,88,399,16.3,Replication Lag,High,Open,Abnormal
+ALT00940,22-06-2026 13:05,192.168.1.16,Firewall,FW-EDGE-03,93,89,76,424,3,Rule Violation,High,Open,Abnormal
+ALT00941,22-06-2026 13:06,192.168.1.16,Firewall,FW-EDGE-03,75,90,90,315,14.1,Port Scan Detect,High,Resolved,Abnormal
+ALT00942,22-06-2026 13:11,192.168.1.16,Firewall,FW-EDGE-03,28,59,63,26,0.4,Low Memory,Low,Healthy,Normal
+ALT00943,22-06-2026 13:14,192.168.1.16,Firewall,FW-EDGE-03,73,96,61,436,19.4,Disk Failure,Critical,Open,Abnormal
+ALT00944,22-06-2026 13:18,192.168.1.16,Firewall,FW-EDGE-03,20,42,60,35,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00945,22-06-2026 13:26,192.168.1.16,Firewall,FW-EDGE-03,70,73,70,158,15,Disk Full,Critical,Resolved,Abnormal
+ALT00946,22-06-2026 13:34,192.168.1.16,Firewall,FW-EDGE-03,33,52,35,13,0.1,Heartbeat OK,Low,Resolved,Normal
+ALT00947,22-06-2026 13:35,192.168.1.16,Firewall,FW-EDGE-03,90,97,87,292,17.1,Packet Loss,High,Open,Abnormal
+ALT00948,22-06-2026 13:36,192.168.1.16,Firewall,FW-EDGE-03,37,52,66,40,0.5,Low CPU,Low,Resolved,Normal
+ALT00949,22-06-2026 13:40,192.168.1.16,Firewall,FW-EDGE-03,6,42,56,21,0.3,Low Memory,Low,Resolved,Normal
+ALT00950,22-06-2026 13:47,192.168.1.16,Firewall,FW-EDGE-03,36,54,61,23,0.2,Healthy,Low,Resolved,Normal
+ALT00951,22-06-2026 10:01,192.168.1.31,Load Balancer,LB-02,85,81,88,198,10.6,Disk Failure,Critical,Open,Abnormal
+ALT00952,22-06-2026 10:09,192.168.1.31,Load Balancer,LB-02,93,92,84,293,16.8,Latency Spike,Medium,Open,Abnormal
+ALT00953,22-06-2026 10:17,192.168.1.31,Load Balancer,LB-02,15,54,33,19,0.3,Heartbeat OK,Low,Healthy,Normal
+ALT00954,22-06-2026 10:25,192.168.1.31,Load Balancer,LB-02,75,89,91,131,16.1,Disk Failure,Critical,Resolved,Abnormal
+ALT00955,22-06-2026 10:30,192.168.1.31,Load Balancer,LB-02,71,70,82,213,7.8,Agent Down,High,Investigating,Abnormal
+ALT00956,22-06-2026 10:33,192.168.1.31,Load Balancer,LB-02,7,19,41,28,0.1,Low Memory,Low,Healthy,Normal
+ALT00957,22-06-2026 10:35,192.168.1.31,Load Balancer,LB-02,21,36,70,23,0.4,Low CPU,Low,Closed,Normal
+ALT00958,22-06-2026 10:40,192.168.1.31,Load Balancer,LB-02,37,53,62,7,0.4,Heartbeat OK,Low,Resolved,Normal
+ALT00959,22-06-2026 10:48,192.168.1.31,Load Balancer,LB-02,12,21,70,40,0.3,Heartbeat OK,Low,Healthy,Normal
+ALT00960,22-06-2026 10:49,192.168.1.31,Load Balancer,LB-02,45,22,33,24,0.1,Traffic Normal,Low,Resolved,Normal
+ALT00961,22-06-2026 10:57,192.168.1.31,Load Balancer,LB-02,11,24,61,24,0.2,Low CPU,Low,Healthy,Normal
+ALT00962,22-06-2026 10:59,192.168.1.31,Load Balancer,LB-02,31,15,35,31,0.2,Low CPU,Low,Closed,Normal
+ALT00963,22-06-2026 11:02,192.168.1.31,Load Balancer,LB-02,92,94,86,264,13,Malware Detected,High,Investigating,Abnormal
+ALT00964,22-06-2026 11:05,192.168.1.31,Load Balancer,LB-02,31,29,28,28,0.2,Low Memory,Low,Resolved,Normal
+ALT00965,22-06-2026 11:13,192.168.1.31,Load Balancer,LB-02,28,16,48,10,0.4,Low Memory,Low,Closed,Normal
+ALT00966,22-06-2026 11:15,192.168.1.31,Load Balancer,LB-02,82,94,70,302,2.2,Backend Unreachable,Critical,Open,Abnormal
+ALT00967,22-06-2026 11:18,192.168.1.31,Load Balancer,LB-02,45,60,62,34,0.5,Healthy,Low,Resolved,Normal
+ALT00968,22-06-2026 11:25,192.168.1.31,Load Balancer,LB-02,40,34,66,21,0.5,Link Stable,Low,Healthy,Normal
+ALT00969,22-06-2026 11:30,192.168.1.31,Load Balancer,LB-02,14,59,45,29,0.3,Low Memory,Low,Closed,Normal
+ALT00970,22-06-2026 11:38,192.168.1.31,Load Balancer,LB-02,30,27,39,6,0,Heartbeat OK,Low,Resolved,Normal
+ALT00971,22-06-2026 11:45,192.168.1.31,Load Balancer,LB-02,13,48,54,19,0.1,Link Stable,Low,Closed,Normal
+ALT00972,22-06-2026 11:50,192.168.1.31,Load Balancer,LB-02,45,25,21,2,0.4,Heartbeat OK,Low,Closed,Normal
+ALT00973,22-06-2026 11:55,192.168.1.31,Load Balancer,LB-02,93,83,92,136,14.9,Latency Spike,Medium,Open,Abnormal
+ALT00974,22-06-2026 12:00,192.168.1.31,Load Balancer,LB-02,12,18,68,8,0.2,Routine Check,Low,Closed,Normal
+ALT00975,22-06-2026 12:01,192.168.1.31,Load Balancer,LB-02,42,51,65,35,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00976,22-06-2026 12:07,192.168.1.31,Load Balancer,LB-02,91,74,84,346,15,Connection Pool Exhaust,Critical,Open,Abnormal
+ALT00977,22-06-2026 12:13,192.168.1.31,Load Balancer,LB-02,28,44,26,10,0.4,Traffic Normal,Low,Resolved,Normal
+ALT00978,22-06-2026 12:15,192.168.1.31,Load Balancer,LB-02,98,74,90,189,9.5,Disk Full,Critical,Open,Abnormal
+ALT00979,22-06-2026 12:22,192.168.1.31,Load Balancer,LB-02,30,31,57,32,0.3,Low Memory,Low,Resolved,Normal
+ALT00980,22-06-2026 12:30,192.168.1.31,Load Balancer,LB-02,15,24,52,9,0.2,Low CPU,Low,Resolved,Normal
+ALT00981,22-06-2026 12:33,192.168.1.31,Load Balancer,LB-02,38,22,64,14,0.2,Low Memory,Low,Healthy,Normal
+ALT00982,22-06-2026 12:36,192.168.1.31,Load Balancer,LB-02,12,53,46,8,0.1,Routine Check,Low,Closed,Normal
+ALT00983,22-06-2026 12:41,192.168.1.31,Load Balancer,LB-02,73,81,79,271,6.8,Link Down,Critical,Resolved,Abnormal
+ALT00984,22-06-2026 12:42,192.168.1.31,Load Balancer,LB-02,42,41,23,20,0.4,Traffic Normal,Low,Healthy,Normal
+ALT00985,22-06-2026 12:45,192.168.1.31,Load Balancer,LB-02,5,22,55,23,0,Low CPU,Low,Healthy,Normal
+ALT00986,22-06-2026 12:52,192.168.1.31,Load Balancer,LB-02,41,43,41,25,0.2,Routine Check,Low,Closed,Normal
+ALT00987,22-06-2026 12:55,192.168.1.31,Load Balancer,LB-02,45,44,68,29,0.3,Low Memory,Low,Healthy,Normal
+ALT00988,22-06-2026 13:01,192.168.1.31,Load Balancer,LB-02,82,77,85,253,11.3,Disk Full,Critical,Resolved,Abnormal
+ALT00989,22-06-2026 13:06,192.168.1.31,Load Balancer,LB-02,15,60,21,37,0.3,Heartbeat OK,Low,Closed,Normal
+ALT00990,22-06-2026 13:11,192.168.1.31,Load Balancer,LB-02,40,20,32,40,0.3,Healthy,Low,Healthy,Normal
+ALT00991,22-06-2026 13:15,192.168.1.31,Load Balancer,LB-02,6,22,62,35,0.1,Low Memory,Low,Healthy,Normal
+ALT00992,22-06-2026 13:20,192.168.1.31,Load Balancer,LB-02,42,43,25,35,0.3,Traffic Normal,Low,Resolved,Normal
+ALT00993,22-06-2026 13:21,192.168.1.31,Load Balancer,LB-02,26,42,31,27,0,Healthy,Low,Closed,Normal
+ALT00994,22-06-2026 13:27,192.168.1.31,Load Balancer,LB-02,73,73,94,166,6.4,Rule Violation,High,Investigating,Abnormal
+ALT00995,22-06-2026 13:32,192.168.1.31,Load Balancer,LB-02,24,41,63,11,0,Traffic Normal,Low,Resolved,Normal
+ALT00996,22-06-2026 13:35,192.168.1.31,Load Balancer,LB-02,79,82,66,243,3.7,Unauthorized Login,Critical,Open,Abnormal
+ALT00997,22-06-2026 13:40,192.168.1.31,Load Balancer,LB-02,71,76,75,465,12.3,Packet Loss,High,Investigating,Abnormal
+ALT00998,22-06-2026 13:48,192.168.1.31,Load Balancer,LB-02,29,22,37,4,0.2,Low Memory,Low,Closed,Normal
+ALT00999,22-06-2026 13:55,192.168.1.31,Load Balancer,LB-02,83,90,74,89,6.1,Port Scan Detect,High,Open,Abnormal
+ALT01000,22-06-2026 13:59,192.168.1.31,Load Balancer,LB-02,13,34,56,27,0.2,Link Stable,Low,Closed,Normal

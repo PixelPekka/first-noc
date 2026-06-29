@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useParams } from "react-router-dom";
 import { Groq } from "groq-sdk";
+import { useEffect } from "react";
 
 const apiKey = import.meta.env.VITE_NOC_KEY;
 
@@ -46,10 +47,17 @@ function CaseActions() {
 
   const [aiSummary, setAiSummary] = useState("");
   const [loading, setLoading] = useState(false);
+  const [cases, setCases] = useState([]);
 
-  const savedCases = JSON.parse(localStorage.getItem("cases")) || [];
+  useEffect(() => {
+    fetch("http://localhost:3000/api/list_cases")
+      .then((res) => res.json())
+      .then((caseData) => {
+        setCases(caseData.data);
+      });
+  }, []);
 
-  const selectedCase = savedCases.find((c) => c.caseId.toString() === id);
+  const selectedCase = cases.find((c) => c.caseId.toString() === id);
 
   if (!selectedCase) {
     return <h2>Case not found</h2>;

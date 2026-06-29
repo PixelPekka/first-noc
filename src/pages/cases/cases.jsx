@@ -1,7 +1,6 @@
 import { useParams, Link } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { devices } from "../../data";
-import "../../static/css/cases.css"; 
+import "../../static/css/cases.css";
 
 function Case() {
   const { id } = useParams();
@@ -9,47 +8,99 @@ function Case() {
   const [cases, setCases] = useState([]);
   const [selectedCase, setSelectedCase] = useState(null);
   const [selectedItem, setSelectedItem] = useState(null);
+  const [devices, setDevices] = useState([]);
+  const [savedcasesTemp, setSavedcasesTemp] = useState([]);
 
-  const handleDelete = (caseId) => {
-    const updatedCases = cases.filter((item) => item.caseId !== caseId);
-    setCases(updatedCases);
-    localStorage.setItem("cases", JSON.stringify(updatedCases));
-  };
+  const handleDelete = async (caseId) => {
+    try {
+      const response = await fetch(
+        `http://localhost:3000/api/case/${caseId}/dismiss`,
+        {
+          method: "PUT",
+        },
+      );
 
-  const saveRemarks = () => {
-    const savedCases = JSON.parse(localStorage.getItem("cases")) || [];
-    const updatedCases = savedCases.map((c) =>
-      c.caseId === selectedCase.caseId
-        ? { ...c, remarks: selectedCase.remarks }
-        : c
-    );
-    localStorage.setItem("cases", JSON.stringify(updatedCases));
-    alert("System database synchronized: Remarks updated.");
-  };
+      const data = await response.json();
 
-  useEffect(() => {
-    const savedCases = JSON.parse(localStorage.getItem("cases")) || [];
+      if (response.ok) {
+        setCases((prev) => prev.filter((item) => item.caseId !== caseId));
+      }
 
-    if (!id) {
-      setCases(savedCases);
-      return;
+      alert(data.message);
+    } catch (err) {
+      console.error(err);
     }
+  };
 
-    const foundCase = savedCases.find((c) => c.caseId.toString() === id);
-    if (!foundCase) return;
+  const saveRemarks = async () => {
+    try {
+      const response = await fetch(
+        `http://localhost:3000/api/case/${selectedCase.caseId}/remark`,
+        {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            remark: selectedCase.remarks,
+          }),
+        },
+      );
 
-    const item = devices.find((d) => d.id === foundCase.deviceId);
-    setSelectedCase(foundCase);
-    setSelectedItem(item);
+      const data = await response.json();
+
+      alert(data.message);
+    } catch (err) {
+      console.error(err);
+      alert("Failed to save remark");
+    }
+  };
+  useEffect(() => {
+    fetch("http://localhost:3000/api/list_cases")
+      .then((res) => res.json())
+      .then((caseData) => {
+        setCases(caseData.data);
+
+        fetch("http://localhost:3000/api/alerts")
+          .then((res) => res.json())
+          .then((alertData) => {
+            setDevices(alertData.data);
+
+            if (!id) return;
+
+            const foundCase = caseData.data.find(
+              (c) => c.caseId.toString() === id,
+            );
+
+            if (!foundCase) return;
+
+            const item = alertData.data.find(
+              (d) => d["Device Name"] === foundCase.deviceName,
+            );
+
+            setSelectedCase(foundCase);
+            setSelectedItem(item);
+
+            console.log(foundCase);
+            console.log(item);
+          });
+      })
+      .catch((err) => console.error(err));
   }, [id]);
 
-  
+  const activeCases = cases.filter((c) => c.active === "true");
+
   if (!id) {
     return (
-      <div className="cyber-page-wrapper"  style={{backgroundColor:" rgba(15, 23, 42, 0.75)"}}>
+      <div
+        className="cyber-page-wrapper"
+        style={{ backgroundColor: " rgba(15, 23, 42, 0.75)" }}
+      >
         <div className="cyber-header">
           <h2 className="cyber-title">Incident Center</h2>
-          <span className="cyber-subtitle">{cases.length} Open investigation files</span>
+          <span className="cyber-subtitle">
+            {activeCases.length} Open investigation files
+          </span>
         </div>
 
         <div className="cyber-glass-card">
@@ -72,20 +123,28 @@ function Case() {
                   </tr>
                 </thead>
                 <tbody>
-                  {cases.map((item) => (
+                  {activeCases.map((item) => (
                     <tr key={item.caseId}>
                       <td className="mono-text text-link">
-                        <Link to={`/cases/${item.caseId}/action`}>#{item.caseId}</Link>
+                        <Link to={`/cases/${item.caseId}/action`}>
+                          #{item.caseId}
+                        </Link>
                       </td>
                       <td className="device-primary-cell">{item.deviceName}</td>
-                      <td><span className="alert-text-span">{item.alert}</span></td>
                       <td>
-                        <span className={`status-pill ${item.status?.toLowerCase() || 'pending'}`}>
+                        <span className="alert-text-span">{item.alert}</span>
+                      </td>
+                      <td>
+                        <span
+                          className={`status-pill ${item.status?.toLowerCase() || "pending"}`}
+                        >
                           <span className="status-dot"></span>
                           {item.status || "Investigating"}
                         </span>
                       </td>
-                      <td className="time-cell">{new Date(item.createdAt).toLocaleString()}</td>
+                      <td className="time-cell">
+                        {new Date(item.createdAt).toLocaleString()}
+                      </td>
                       <td>
                         <button
                           className="btn-dismiss-action"
@@ -112,7 +171,15 @@ function Case() {
         <div className="cyber-glass-card empty-cases">
           <h3 className="cyber-title">File Not Found</h3>
           <p>The incident token reference does not match terminal databanks.</p>
-          <Link to="/cases" className="btn-secondary" style={{textDecoration: 'none', display:'inline-block', marginTop:'15px'}}>
+          <Link
+            to="/cases"
+            className="btn-secondary"
+            style={{
+              textDecoration: "none",
+              display: "inline-block",
+              marginTop: "15px",
+            }}
+          >
             Return to Base
           </Link>
         </div>
@@ -124,44 +191,46 @@ function Case() {
   return (
     <div className="cyber-page-wrapper">
       <div className="cyber-header">
-        <Link to="/cases" className="back-link">← Return to Diagnostics Ledger</Link>
-        <h2 className="cyber-title">Analysis Matrix: File #{selectedCase.caseId}</h2>
+        <Link to="/cases" className="back-link">
+          ← Return to Diagnostics Ledger
+        </Link>
+        <h2 className="cyber-title">
+          Analysis Matrix: File #{selectedCase.caseId}
+        </h2>
       </div>
 
       <div className="detail-grid-layout">
         {/* Left Column: Device Spec Sheet Card */}
         <div className="cyber-glass-card">
           <div className="card-header-accent">
-            <span className={`severity-tag ${(selectedItem.alert_type || 'low').toLowerCase()}`}>
+            {/* <span className={`severity-tag ${(selectedItem.alert_type || 'low').toLowerCase()}`}>
               {(selectedItem.alert_type || 'Low Severity').toUpperCase()}
-            </span>
-            <h3 className="device-title-main">{selectedItem.name}</h3>
+            </span> */}
+            <h3 className="device-title-main">{selectedItem["Device Name"]}</h3>
           </div>
 
           <div className="spec-sheet">
             <div className="spec-row">
-              <span className="label">Asset Model / Type</span>
-              <span className="value badge-type">{selectedItem.type}</span>
+              <span className="label">Type</span>
+              <span className="value badge-type">
+                {selectedItem["Device Type"]}
+              </span>
             </div>
             <div className="spec-row">
-              <span className="label">Network Terminal Address</span>
-              <span className="value mono-text">{selectedItem.ip}</span>
+              <span className="label">Alert Type</span>
+              <span className="value mono-text">
+                {selectedItem["Alert Type"]}
+              </span>
             </div>
             <div className="spec-row">
-              <span className="label">Manufacturer System</span>
-              <span className="value">{selectedItem.vendor}</span>
+              <span className="label">Device id</span>
+              <span className="value">{selectedItem.id}</span>
             </div>
             <div className="spec-row">
-              <span className="label">Physical Grid Location</span>
-              <span className="value text-highlight">{selectedItem.location}</span>
-            </div>
-            <div className="spec-row">
-              <span className="label">Pulse Diagnostic</span>
-              <span className="value status-text-colored">{selectedItem.status}</span>
-            </div>
-            <div className="spec-row">
-              <span className="label">Trigger Payload</span>
-              <span className="value alert-text-span">{selectedItem.alert}</span>
+              <span className="label">Severity</span>
+              <span className="value alert-text-span">
+                {selectedItem["Severity"]}
+              </span>
             </div>
             <div className="spec-row">
               <span className="label">Initial Capture Time</span>
@@ -175,9 +244,11 @@ function Case() {
           <div className="card-header-accent">
             <h3 className="panel-section-title">Incident Response Log</h3>
           </div>
-          
+
           <div className="terminal-textarea-container">
-            <label className="input-label">Operator Diagnostics & Directives</label>
+            <label className="input-label">
+              Operator Diagnostics & Directives
+            </label>
             <textarea
               className="cyber-textarea"
               rows="6"

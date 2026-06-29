@@ -25,7 +25,7 @@ function Dashboard() {
   return (
     <>
       <div className="container-fluid p-4" style={{}}>
-        <h2 className="mb-4">Dashboard</h2>
+        <h2 className="mb-4" style={{color:"white"}}>Dashboard</h2>
 
         <div className="row g-3">
           {stats.map((item, index) => (

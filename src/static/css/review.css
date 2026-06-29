@@ -1,0 +1,175 @@
+/* --- Core Dashboard Variables (Mirrored from your design system) --- */
+:root {
+  --panel-bg: rgba(15, 23, 42, 0.75);
+  --panel-border: rgba(255, 255, 255, 0.08);
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  
+  /* Cyber Accent Palette */
+  --clr-neon-blue: #00d2ff;
+  --clr-neon-purple: #6366f1;
+  --clr-neon-red: #ef4444;
+  --clr-neon-orange: #f97316;
+  --clr-neon-green: #10b981;
+}
+
+/* --- Fixed Layout & Navigation Bug Repair --- */
+/* Replacing absolute positioning with full viewport flexbox alignment. 
+   This keeps the page structure intact so your Navbar stretches to 100% width cleanly. */
+div:has(> .rev) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); /* Adjusts perfectly below your header navbar */
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* --- Cyber Glassmorphism Component Card --- */
+.rev {
+  background: var(--panel-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  padding: 32px;
+  width: 100%;
+  max-width: 480px;
+  box-sizing: border-box;
+  color: var(--text-main);
+}
+
+/* --- Component Typography Headers --- */
+.rev h3 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin: 0 0 24px 0;
+  text-transform: uppercase;
+  
+  /* Applying your signature layout gradient color fill */
+  background: linear-gradient(90deg, #5274fe, #83f3c1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  
+  border-bottom: 1px solid var(--panel-border);
+  padding-bottom: 16px;
+}
+
+/* --- Device Highlight Row --- */
+.rev p:first-of-type {
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.rev p:first-of-type strong {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+/* --- Spec Sheet Layout Mapping --- */
+/* Splitting text content cleanly into a key-value grid system without changing your React tags */
+.rev p:not(:first-of-type) {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  align-items: center;
+  font-size: 14px;
+  margin: 0;
+  padding: 12px 0;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* This targets your data value strings rendering inside your component rows */
+.rev p:not(:first-of-type) {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+/* --- Action Controls Terminal Interfaces --- */
+.rev button {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 24px;
+  box-sizing: border-box;
+}
+
+/* Action Primary (Create Case) Button */
+.rev .btn-danger {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.rev .btn-danger:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.45);
+  transform: translateY(-1px);
+}
+
+.rev .btn-danger:active {
+  transform: translateY(0);
+}
+
+/* Secondary (Dismiss) Button */
+.rev .btn-secondary {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--clr-neon-red);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.rev .btn-secondary:hover {
+  background: var(--clr-neon-red);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
+
+/* Fixed spacing fallback system helper */
+.ms-2 {
+  margin-left: 12px !important;
+}
+
+/* --- Global Page Backdrop Layout Override --- */
+html, body {
+  background-color: rgba(15, 23, 42, 0.75) !important; /* Deep cyber slate gray background */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+}
+/* --- Sidebar & Layout Height Enforcement --- */
+/* Targets typical React sidebar wrapper layout selectors */
+.sidebar, 
+aside, 
+[class*="sidebar"],
+[class*="side-nav"],
+.sidebar-wrapper {
+  min-height: 100vh !important;
+  height: 100% !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensures the layout parent wrapper behaves cleanly and doesn't clip */
+.app-container,
+.main-layout,
+div:has(> .rev) {
+  min-height: 100vh;
+  display: flex;
+}

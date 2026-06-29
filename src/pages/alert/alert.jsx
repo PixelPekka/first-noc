@@ -1,64 +1,94 @@
-
 import "../../static/css/alert.css";
-import { devices } from "../../data";
 import { useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
 
 function Alert({ isOpen, onClose }) {
   const navigate = useNavigate();
 
-  if (!isOpen) return null;
+  const [alerts, setAlerts] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-  const activeAlerts = devices.filter(
-    (device) => device.alert !== "None"
-  );
+  useEffect(() => {
+    fetch("http://localhost:3000/api/alerts")
+      .then((res) => res.json())
+      .then((data) => {
+        setAlerts(data.data);
+        setLoading(false);
+      })
+      .catch((err) => {
+        console.error("Error fetching alerts:", err);
+        setLoading(false);
+      });
+  }, []);
+
+  if (!isOpen) return null;
 
   return (
     <div className="modal-overlay">
       <div className="modal-container">
         <div className="alert-header">
           <h3 className="alert-title">
-             Active Alerts ({activeAlerts.length})
+            Active Alerts ({alerts.length})
           </h3>
         </div>
 
-        {activeAlerts.map((device) => (
-          <div
-            key={device.id}
-            className={`alert-card ${
-              device.alert_type
-                ? device.alert_type.toLowerCase()
-                : "low"
-            }`}
-          >
-            <strong>{device.name}</strong>
-
-            <p>
-              {device.alert}
-            </p>
-
-            <div className="alert-footer">
-              <button
-                className="create-case-btn"
-                onClick={() => {
-                  onClose();
-                  navigate(`/review/${device.id}`);
-                }}
+        {loading ? (
+          <p className="text-center">Loading alerts...</p>
+        ) : (
+          <>
+            {alerts.map((alert, index) => (
+              <div
+                key={index}
+                className={`alert-card ${
+                  alert.Severity
+                    ? alert.Severity.toLowerCase()
+                    : "medium"
+                }`}
               >
-                Take Action
-              </button>
+                <strong>{alert["Device Name"]}</strong>
 
-              <button
-                type="button"
+                <p>
+                  <b>{alert["Alert Type"]}</b>
+                </p>
+
+                <p>
+                  {alert["Device Type"]} | {alert["IP Address"]}
+                </p>
+
+                <p>
+                  Severity: <b>{alert.Severity}</b>
+                </p>
+
+                <p>
+                  Status: <b>{alert.Status}</b>
+                </p>
+
+                <div className="alert-footer">
+                  <button
+                    className="create-case-btn"
+                    onClick={() => {
+                      onClose();
+                      navigate(`/review/${alert.id}`);
+                    }}
+                  >
+                    Take Action
+                  </button>
+
+                  <button
+                    type="button"
                     className="btn btn-secondary btn-sm"
                     style={{ fontSize: "10px" }}
-              >
-                Close
-              </button>
-            </div>
-          </div>
-        ))}
+                    onClick={onClose}
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            ))}
+          </>
+        )}
 
-        {activeAlerts.length === 0 && (
+        {!loading && alerts.length === 0 && (
           <p className="text-center">
             No active alerts
           </p>
